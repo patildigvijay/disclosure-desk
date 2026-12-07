@@ -1971,7 +1971,7 @@ House,20023977,Morgan McGarvey,KY,03,2023-11-16,efile,https://disclosures-clerk.
 Senate,25e0814a-7ea9-41b7-96e6-9c59fbc8c0e3,Thomas H Tuberville,,,2023-11-16,efile,https://efdsearch.senate.gov/search/view/ptr/25e0814a-7ea9-41b7-96e6-9c59fbc8c0e3/,parsed,87,,2026-11-13T08:25:50,,
 House,20023998,Scott H. Peters,CA,50,2023-11-15,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023998.pdf,parsed,3,,2026-11-13T10:37:31,text-2,0
 House,20024004,Gerald E. Connolly,VA,11,2023-11-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20024004.pdf,parsed,3,,2026-11-13T10:37:32,text-2,0
-House,8220046,Michael T. McCaul,TX,10,2023-11-13,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8220046.pdf,needs_review,0,answer cut off at 8000 tokens for 1 pages,2026-12-07T02:36:52,,
+House,8220046,Michael T. McCaul,TX,10,2023-11-13,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8220046.pdf,review,363,,2026-12-07T05:11:04,ai-3,0
 House,20023994,Greg Stanton,AZ,04,2023-11-13,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023994.pdf,parsed,1,,2026-11-13T10:37:33,text-2,0
 House,20023973,Josh Gottheimer,NJ,05,2023-11-11,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023973.pdf,parsed,57,,2026-11-13T10:37:34,text-2,0
 House,20023947,Carol Devine Miller,WV,01,2023-11-09,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023947.pdf,parsed,2,,2026-11-13T10:37:35,text-2,0
@@ -2358,7 +2358,7 @@ House,20022574,Greg Steube,FL,17,2023-03-15,efile,https://disclosures-clerk.hous
 House,8219425,Ann Wagner,MO,02,2023-03-15,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219425.pdf,parsed,4,,2026-12-07T04:48:35,ai-3,0
 House,20022541,Michael C. Burgess,TX,26,2023-03-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022541.pdf,parsed,5,,2026-11-13T10:41:40,text-2,0
 House,20022189,James French Hill,AR,02,2023-03-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022189.pdf,parsed,1,,2026-11-13T10:41:41,text-2,0
-House,8219432,Michael T. McCaul,TX,10,2023-03-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219432.pdf,needs_review,0,answer cut off at 8000 tokens for 1 pages,2026-12-07T04:49:31,,
+House,8219432,Michael T. McCaul,TX,10,2023-03-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219432.pdf,review,208,,2026-12-07T05:26:25,ai-3,0
 Senate,4e5c9e79-cdd5-4fd7-92f1-889fb8c69e11,Thomas H Tuberville,,,2023-03-14,efile,https://efdsearch.senate.gov/search/view/ptr/4e5c9e79-cdd5-4fd7-92f1-889fb8c69e11/,parsed,2,,2026-11-13T08:19:36,,
 House,20022561,John Curtis,UT,03,2023-03-13,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022561.pdf,parsed,16,,2026-11-13T10:41:42,text-2,0
 House,20022557,Lois Frankel,FL,22,2023-03-13,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022557.pdf,parsed,14,,2026-11-13T10:41:43,text-2,0
@@ -2403,14 +2403,14 @@ House,20022451,Seth Moulton,MA,06,2023-02-17,efile,https://disclosures-clerk.hou
 Senate,e3f6ea2b-56c6-4451-b518-36bb67405626,John P Ricketts,,,2023-02-17,efile,https://efdsearch.senate.gov/search/view/ptr/e3f6ea2b-56c6-4451-b518-36bb67405626/,parsed,5,,2026-11-13T08:18:58,,
 Senate,6e55b695-3727-4276-9488-e396c11a1bf1,Gary C Peters,,,2023-02-16,efile,https://efdsearch.senate.gov/search/view/ptr/6e55b695-3727-4276-9488-e396c11a1bf1/,parsed,2,,2026-11-13T08:18:52,,
 House,8219383,Mike Kelly,PA,16,2023-02-15,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219383.pdf,review,6,,2026-12-07T05:06:02,ai-3,0
-House,8219384,Michael T. McCaul,TX,10,2023-02-15,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219384.pdf,needs_ai,0,,2026-11-30T02:46:21,,0
+House,8219384,Michael T. McCaul,TX,10,2023-02-15,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219384.pdf,review,106,,2026-12-07T05:34:36,ai-3,0
 House,20022414,Maria Elvira Salazar,FL,27,2023-02-15,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022414.pdf,parsed,3,,2026-11-13T10:42:10,text-2,0
 House,20022437,Robert J. Wittman,VA,01,2023-02-15,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022437.pdf,parsed,10,,2026-11-13T10:42:11,text-2,0
 House,20022430,Kevin Hern,OK,01,2023-02-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022430.pdf,parsed,48,,2026-11-13T10:42:11,text-2,0
 Senate,9e661d3e-df11-49a3-b66d-3dc83761229d,Thomas H Tuberville,,,2023-02-14,efile,https://efdsearch.senate.gov/search/view/ptr/9e661d3e-df11-49a3-b66d-3dc83761229d/,parsed,24,,2026-11-13T08:18:48,,
 House,20022428,Steve Cohen,TN,09,2023-02-13,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022428.pdf,parsed,1,,2026-11-13T10:42:13,text-2,0
 House,20022423,John Curtis,UT,03,2023-02-13,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022423.pdf,parsed,1,,2026-11-13T10:42:14,text-2,0
-House,8219359,"Charles J. ""Chuck"" Fleischmann",TN,03,2023-02-13,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219359.pdf,needs_ai,0,,2026-11-30T02:46:21,,0
+House,8219359,"Charles J. ""Chuck"" Fleischmann",TN,03,2023-02-13,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219359.pdf,parsed,14,,2026-12-07T05:37:07,ai-3,0
 House,20022409,Scott H. Peters,CA,50,2023-02-13,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022409.pdf,parsed,2,,2026-11-13T10:42:15,text-2,0
 House,20022421,Deborah Ross,NC,02,2023-02-13,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022421.pdf,parsed,2,,2026-11-13T10:42:15,text-2,0
 Senate,65b4f90c-0769-455b-a1d9-6b88b2380ff3,Daniel S Sullivan,,,2023-02-13,efile,https://efdsearch.senate.gov/search/view/ptr/65b4f90c-0769-455b-a1d9-6b88b2380ff3/,parsed,9,,2026-11-13T08:18:46,,
@@ -2419,20 +2419,20 @@ Senate,a8f816e4-4530-48d0-8d61-9f2e853e93d3,Christopher A Coons,,,2023-02-10,efi
 House,20022391,Michael C. Burgess,TX,26,2023-02-09,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022391.pdf,parsed,1,,2026-11-13T10:42:17,text-2,0
 House,20022380,Shri Thanedar,MI,13,2023-02-09,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022380.pdf,parsed,27,,2026-11-13T10:42:18,text-2,0
 House,8219362,Harold Dallas Rogers,KY,05,2023-02-08,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219362.pdf,parsed,0,,2026-11-15T12:27:10,ai-2,0
-House,8219353,Rohit Khanna,CA,17,2023-02-07,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219353.pdf,needs_ai,0,,2026-11-30T02:46:22,,0
-House,8219352,Nicole Malliotakis,NY,11,2023-02-07,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219352.pdf,needs_ai,0,,2026-11-30T02:46:22,,0
-House,8219354,Blaine Luetkemeyer,MO,03,2023-02-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219354.pdf,needs_ai,0,,2026-11-30T02:46:23,,0
+House,8219353,Rohit Khanna,CA,17,2023-02-07,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219353.pdf,review,287,,2026-12-07T05:38:18,ai-3,0
+House,8219352,Nicole Malliotakis,NY,11,2023-02-07,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219352.pdf,review,2,,2026-12-07T05:46:45,ai-3,0
+House,8219354,Blaine Luetkemeyer,MO,03,2023-02-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219354.pdf,review,4,,2026-12-07T05:47:39,ai-3,0
 House,20022355,Suzan K. DelBene,WA,01,2023-02-06,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022355.pdf,parsed,5,,2026-11-13T10:42:20,text-2,0
 House,20022337,Mark Dr Green,TN,07,2023-02-05,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022337.pdf,parsed,1,,2026-11-13T10:42:21,text-2,0
 House,20022370,Robert E. Latta,OH,05,2023-02-05,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022370.pdf,parsed,1,,2026-11-13T10:42:22,text-2,0
 House,20022368,Steve Cohen,TN,09,2023-02-04,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022368.pdf,parsed,5,,2026-11-13T10:42:22,text-2,0
 House,20022352,Virginia Foxx,NC,05,2023-02-03,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022352.pdf,parsed,2,,2026-11-13T10:42:23,text-2,0
 House,20022357,Lois Frankel,FL,22,2023-02-03,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022357.pdf,parsed,8,,2026-11-13T10:42:24,text-2,0
-House,8219356,Max Miller,OH,07,2023-02-03,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219356.pdf,needs_ai,0,,2026-11-30T02:46:23,,0
+House,8219356,Max Miller,OH,07,2023-02-03,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219356.pdf,parsed,3,,2026-12-07T05:48:28,ai-3,0
 House,20022362,Rudy Yakym III,IN,02,2023-02-03,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022362.pdf,parsed,3,,2026-11-13T10:42:25,text-2,0
 Senate,d8492435-8553-415f-b62f-05a5265f41ef,Thomas R Carper,,,2023-02-02,efile,https://efdsearch.senate.gov/search/view/ptr/d8492435-8553-415f-b62f-05a5265f41ef/,parsed,27,,2026-11-13T08:18:28,,
-Senate,e88a2069-7bc6-4635-ae19-37fbd533a3f1,RICHARD BLUMENTHAL,,,2023-02-01,paper,https://efdsearch.senate.gov/search/view/paper/e88a2069-7bc6-4635-ae19-37fbd533a3f1/,needs_review,0,,2026-11-30T02:46:24,,0
-House,8219343,Diana Harshbarger,TN,01,2023-01-30,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219343.pdf,needs_ai,0,,2026-11-30T02:46:24,,0
+Senate,e88a2069-7bc6-4635-ae19-37fbd533a3f1,RICHARD BLUMENTHAL,,,2023-02-01,paper,https://efdsearch.senate.gov/search/view/paper/e88a2069-7bc6-4635-ae19-37fbd533a3f1/,parsed,5,,2026-12-07T05:49:40,ai-3,0
+House,8219343,Diana Harshbarger,TN,01,2023-01-30,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219343.pdf,review,33,,2026-12-07T05:49:59,ai-3,0
 House,20022322,Mark Dr Green,TN,07,2023-01-30,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022322.pdf,parsed,1,,2026-11-13T10:42:26,text-2,0
 House,20022340,William R. Keating,MA,09,2023-01-30,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022340.pdf,parsed,2,,2026-11-13T10:42:27,text-2,0
 House,20022343,Seth Moulton,MA,06,2023-01-30,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022343.pdf,parsed,2,,2026-11-13T10:42:27,text-2,0
@@ -2441,12 +2441,12 @@ House,20022325,Michael Garcia,CA,27,2023-01-26,efile,https://disclosures-clerk.h
 House,20022259,Michael C. Burgess,TX,26,2023-01-25,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022259.pdf,parsed,2,,2026-11-13T10:42:29,text-2,0
 House,20022320,Nancy Pelosi,CA,11,2023-01-25,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022320.pdf,parsed,1,,2026-11-13T10:42:30,text-2,0
 House,20022309,Gerald E. Connolly,VA,11,2023-01-24,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022309.pdf,parsed,3,,2026-11-13T10:42:31,text-2,0
-House,8219339,David Kustoff,TN,08,2023-01-24,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219339.pdf,needs_ai,0,,2026-11-30T02:46:25,,0
+House,8219339,David Kustoff,TN,08,2023-01-24,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219339.pdf,review,1,,2026-12-07T05:52:57,ai-3,0
 House,20022312,Austin Scott,GA,08,2023-01-23,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022312.pdf,parsed,1,,2026-11-13T10:42:32,text-2,0
 House,20022288,Suzan K. DelBene,WA,01,2023-01-21,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022288.pdf,parsed,5,,2026-11-13T10:42:33,text-2,0
-House,8219336,Anthony E. Gonzalez,OH,16,2023-01-20,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219336.pdf,needs_ai,0,,2026-11-30T02:46:25,,0
+House,8219336,Anthony E. Gonzalez,OH,16,2023-01-20,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219336.pdf,review,1,,2026-12-07T05:53:39,ai-3,0
 House,20022265,Christopher L. Jacobs,NY,27,2023-01-20,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022265.pdf,parsed,43,,2026-11-13T10:42:34,text-2,0
-House,8219340,Michael T. McCaul,TX,10,2023-01-19,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219340.pdf,needs_ai,0,,2026-11-30T02:46:26,,0
+House,8219340,Michael T. McCaul,TX,10,2023-01-19,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219340.pdf,review,183,,2026-12-07T05:54:51,ai-3,0
 House,20022293,Debbie Dingell,MI,12,2023-01-19,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022293.pdf,parsed,1,,2026-11-13T10:42:36,text-2,0
 House,20022270,Michael Patrick Guest,MS,03,2023-01-19,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022270.pdf,parsed,10,,2026-11-13T10:42:36,text-2,0
 Senate,6b92f351-93e8-446a-a4d9-435bd9693d47,Rick Scott,,,2023-01-19,efile,https://efdsearch.senate.gov/search/view/ptr/6b92f351-93e8-446a-a4d9-435bd9693d47/,parsed,7,,2026-11-13T08:18:14,,
@@ -2461,11 +2461,11 @@ House,20022285,Kevin Hern,OK,01,2023-01-13,efile,https://disclosures-clerk.house
 House,20022221,Debbie Lesko,AZ,08,2023-01-13,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022221.pdf,parsed,1,,2026-11-13T10:42:41,text-2,0
 Senate,5d41d5a8-eb5b-4092-aae1-99a26f4932f2,Maria Cantwell,,,2023-01-13,efile,https://efdsearch.senate.gov/search/view/ptr/5d41d5a8-eb5b-4092-aae1-99a26f4932f2/,parsed,1,,2026-11-13T08:18:04,,
 Senate,6f6c5dfb-d731-4c2c-895b-2c842918bf3e,Thomas H Tuberville,,,2023-01-13,efile,https://efdsearch.senate.gov/search/view/ptr/6f6c5dfb-d731-4c2c-895b-2c842918bf3e/,parsed,24,,2026-11-13T08:18:05,,
-House,8219321,Ann Wagner,MO,02,2023-01-12,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219321.pdf,needs_ai,0,,2026-11-30T02:46:26,,0
+House,8219321,Ann Wagner,MO,02,2023-01-12,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219321.pdf,review,1,,2026-12-07T06:01:37,ai-3,0
 House,20022271,Earl Blumenauer,OR,03,2023-01-12,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022271.pdf,parsed,2,,2026-11-13T10:42:42,text-2,0
 House,20022260,Nancy Pelosi,CA,12,2023-01-12,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022260.pdf,parsed,13,,2026-11-13T10:42:42,text-2,0
 House,20022269,Victoria Spartz,IN,05,2023-01-12,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022269.pdf,parsed,1,,2026-11-13T10:42:43,text-2,0
-House,8219317,Mike Kelly,PA,16,2023-01-11,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219317.pdf,needs_ai,0,,2026-11-30T02:46:27,,0
+House,8219317,Mike Kelly,PA,16,2023-01-11,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219317.pdf,review,1,,2026-12-07T06:02:58,ai-3,0
 Senate,63e282d7-c362-49de-8c60-4e7389ab2d19,Jacklyn S Rosen,,,2023-01-11,efile,https://efdsearch.senate.gov/search/view/ptr/63e282d7-c362-49de-8c60-4e7389ab2d19/,parsed,4,,2026-11-13T08:17:56,,
 Senate,4df8548a-b058-4538-b273-ede087597a28,JOHN BOOZMAN,,,2023-01-11,paper,https://efdsearch.senate.gov/search/view/paper/4df8548a-b058-4538-b273-ede087597a28/,parsed,2,,2026-11-15T12:50:23,ai-2,0
 House,20022249,John Curtis,UT,03,2023-01-10,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022249.pdf,parsed,8,,2026-11-13T10:42:44,text-2,0
@@ -2475,7 +2475,7 @@ Senate,44d5e494-6825-487d-9ffd-d2e7725d5cfa,Susan M Collins,,,2023-01-10,efile,h
 House,8219320,Harold Dallas Rogers,KY,05,2023-01-09,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219320.pdf,review,1,,2026-11-15T12:50:41,ai-2,0
 House,20022193,Mark Dr Green,TN,07,2023-01-09,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022193.pdf,parsed,2,,2026-11-13T10:42:47,text-2,0
 House,20022212,James R. Langevin,RI,02,2023-01-09,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022212.pdf,parsed,3,,2026-11-13T10:42:48,text-2,0
-House,8219318,Rohit Khanna,CA,17,2023-01-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219318.pdf,needs_ai,0,,2026-11-30T02:46:27,,0
+House,8219318,Rohit Khanna,CA,17,2023-01-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219318.pdf,review,627,,2026-12-07T06:03:35,ai-3,0
 House,8219454,Kurt Schrader,OR,05,2023-01-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219454.pdf,parsed,8,,2026-11-15T13:00:10,ai-2,0
 House,20022218,Lois Frankel,FL,21,2023-01-06,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022218.pdf,parsed,11,,2026-11-13T10:42:50,text-2,0
 House,20022228,Lloyd Doggett,TX,35,2023-01-05,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022228.pdf,parsed,5,,2026-11-13T10:42:50,text-2,0
@@ -2483,7 +2483,7 @@ House,20022227,Robert J. Wittman,VA,01,2023-01-05,efile,https://disclosures-cler
 Senate,3091f74a-6d05-49da-b260-8c6866ce7fa5,Thomas R Carper,,,2023-01-05,efile,https://efdsearch.senate.gov/search/view/ptr/3091f74a-6d05-49da-b260-8c6866ce7fa5/,parsed,2,,2026-11-13T08:17:39,,
 House,20022225,Earl Blumenauer,OR,03,2023-01-04,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022225.pdf,parsed,2,,2026-11-13T10:42:52,text-2,0
 House,20022224,Carol Devine Miller,WV,03,2023-01-04,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022224.pdf,review,3,,2026-11-13T10:42:53,text-2,0
-House,8219315,Diana Harshbarger,TN,01,2023-01-03,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219315.pdf,needs_ai,0,,2026-11-30T02:46:28,,0
+House,8219315,Diana Harshbarger,TN,01,2023-01-03,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219315.pdf,review,35,,2026-12-07T06:16:43,ai-3,0
 House,20022211,Virginia Foxx,NC,05,2023-01-03,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022211.pdf,parsed,9,,2026-11-13T10:42:54,text-2,0
 House,20022213,Virginia Foxx,NC,05,2023-01-03,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022213.pdf,parsed,27,,2026-11-13T10:42:54,text-2,0
 House,20022202,Cindy Axne,IA,03,2023-01-02,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022202.pdf,review,3,,2026-11-13T10:42:55,text-2,0
@@ -2501,7 +2501,7 @@ House,20020767,Nicholas V. Taylor,TX,03,2022-12-26,efile,https://disclosures-cle
 House,20022173,Marie Newman,IL,03,2022-12-23,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022173.pdf,parsed,1,,2026-11-13T10:43:03,text-2,0
 Senate,a878d31a-cc7f-4402-aea8-e2ad2847ab4c,Rick Scott,,,2022-12-23,efile,https://efdsearch.senate.gov/search/view/ptr/a878d31a-cc7f-4402-aea8-e2ad2847ab4c/,parsed,8,,2026-11-13T08:17:16,,
 House,20022166,Bob Gibbs,OH,07,2022-12-22,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022166.pdf,parsed,3,,2026-11-13T10:43:04,text-2,0
-House,8219309,Michael T. McCaul,TX,10,2022-12-22,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219309.pdf,needs_ai,0,,2026-11-30T02:46:28,,0
+House,8219309,Michael T. McCaul,TX,10,2022-12-22,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219309.pdf,review,35,,2026-12-07T06:18:46,ai-3,0
 Senate,0acee755-ed8e-4a93-8785-9946d8c49e03,John W Hickenlooper,,,2022-12-22,efile,https://efdsearch.senate.gov/search/view/ptr/0acee755-ed8e-4a93-8785-9946d8c49e03/,parsed,5,,2026-11-13T08:17:15,,
 House,20022156,William R. Keating,MA,09,2022-12-21,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022156.pdf,parsed,2,,2026-11-13T10:43:05,text-2,0
 House,20022161,Alan S. Lowenthal,CA,47,2022-12-21,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022161.pdf,parsed,4,,2026-11-13T10:43:06,text-2,0
@@ -2528,7 +2528,7 @@ House,20022111,Pete Sessions,TX,17,2022-12-09,efile,https://disclosures-clerk.ho
 Senate,5ac4d053-0258-4531-af39-8a8067f0d085,Thomas R Carper,,,2022-12-09,efile,https://efdsearch.senate.gov/search/view/ptr/5ac4d053-0258-4531-af39-8a8067f0d085/,parsed,11,,2026-11-13T08:16:50,,
 House,20022087,Michael C. Burgess,TX,26,2022-12-08,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022087.pdf,parsed,4,,2026-11-13T10:43:20,text-2,0
 House,20022102,Kevin Hern,OK,01,2022-12-08,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022102.pdf,parsed,9,,2026-11-13T10:43:21,text-2,0
-House,8219294,Kurt Schrader,OR,05,2022-12-08,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219294.pdf,needs_ai,0,,2026-11-30T02:46:29,,0
+House,8219294,Kurt Schrader,OR,05,2022-12-08,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219294.pdf,parsed,66,,2026-12-07T06:20:58,ai-3,0
 House,20022101,Robert J. Wittman,VA,01,2022-12-08,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022101.pdf,parsed,12,,2026-11-13T10:43:22,text-2,0
 House,20022042,Cindy Axne,IA,03,2022-12-07,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022042.pdf,parsed,4,,2026-11-13T10:43:23,text-2,0
 House,20022097,Cliff Bentz,OR,02,2022-12-07,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022097.pdf,parsed,1,,2026-11-13T10:43:24,text-2,0
@@ -2536,11 +2536,11 @@ House,20022086,James R. Langevin,RI,02,2022-12-07,efile,https://disclosures-cler
 House,20011775,Teresa Leger Fernandez,NM,03,2022-12-07,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20011775.pdf,parsed,1,,2026-11-13T10:43:25,text-2,0
 House,20022088,Lloyd Doggett,TX,35,2022-12-06,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022088.pdf,parsed,1,,2026-11-13T10:43:26,text-2,0
 House,20022068,Virginia Foxx,NC,05,2022-12-06,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022068.pdf,review,10,,2026-11-13T10:43:26,text-2,0
-House,8219288,Rohit Khanna,CA,17,2022-12-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219288.pdf,needs_ai,0,,2026-11-30T02:46:29,,0
-House,8219289,Doug Lamborn,CO,05,2022-12-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219289.pdf,needs_ai,0,,2026-11-30T02:46:30,,0
-House,8219290,Doug Lamborn,CO,05,2022-12-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219290.pdf,needs_ai,0,,2026-11-30T02:46:30,,0
+House,8219288,Rohit Khanna,CA,17,2022-12-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219288.pdf,review,608,,2026-12-07T06:23:29,ai-3,0
+House,8219289,Doug Lamborn,CO,05,2022-12-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219289.pdf,review,12,,2026-12-07T06:38:05,ai-3,0
+House,8219290,Doug Lamborn,CO,05,2022-12-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219290.pdf,review,10,,2026-12-07T06:40:14,ai-3,0
 House,8219292,Ann Wagner,MO,02,2022-12-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219292.pdf,parsed,1,,2026-11-15T13:21:14,ai-2,0
-House,8219291,Fred Upton,MI,06,2022-12-05,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219291.pdf,needs_ai,0,,2026-11-30T02:46:31,,0
+House,8219291,Fred Upton,MI,06,2022-12-05,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219291.pdf,review,2,,2026-12-07T06:42:15,ai-3,0
 House,20022078,Earl Blumenauer,OR,03,2022-12-04,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022078.pdf,parsed,2,,2026-11-13T10:43:30,text-2,0
 House,20022071,Brad Sherman,CA,30,2022-12-02,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022071.pdf,parsed,2,,2026-11-13T10:43:30,text-2,0
 House,20022048,Donald Sternoff Beyer Jr.,VA,08,2022-12-01,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022048.pdf,parsed,2,,2026-11-13T10:43:31,text-2,0
@@ -2549,9 +2549,9 @@ House,20021255,Daniel Crenshaw,TX,02,2022-12-01,efile,https://disclosures-clerk.
 House,20021950,Patrick Fallon,TX,04,2022-12-01,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021950.pdf,parsed,1,,2026-11-13T10:43:33,text-2,0
 House,8219286,Thomas Suozzi,NY,03,2022-12-01,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219286.pdf,parsed,5,,2026-11-15T13:23:12,ai-2,0
 House,20022063,Nancy Pelosi,CA,12,2022-11-30,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022063.pdf,parsed,1,,2026-11-13T10:43:34,text-2,0
-Senate,e02847b3-30f1-40ae-90f0-f87752f56472,RICHARD BLUMENTHAL,,,2022-11-30,paper,https://efdsearch.senate.gov/search/view/paper/e02847b3-30f1-40ae-90f0-f87752f56472/,needs_review,0,,2026-11-30T02:46:31,,0
+Senate,e02847b3-30f1-40ae-90f0-f87752f56472,RICHARD BLUMENTHAL,,,2022-11-30,paper,https://efdsearch.senate.gov/search/view/paper/e02847b3-30f1-40ae-90f0-f87752f56472/,parsed,12,,2026-12-07T06:43:29,ai-3,0
 House,20022051,Michael C. Burgess,TX,26,2022-11-29,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022051.pdf,parsed,2,,2026-11-13T10:43:35,text-2,0
-House,8219281,Diana Harshbarger,TN,01,2022-11-29,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219281.pdf,needs_ai,0,,2026-11-30T02:46:32,,0
+House,8219281,Diana Harshbarger,TN,01,2022-11-29,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219281.pdf,review,81,,2026-12-07T06:44:03,ai-3,0
 House,20022049,Steve Womack,AR,03,2022-11-29,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022049.pdf,parsed,1,,2026-11-13T10:43:36,text-2,0
 Senate,ee5452a8-5c24-4044-8ffa-250971a8394c,John W Hickenlooper,,,2022-11-29,efile,https://efdsearch.senate.gov/search/view/ptr/ee5452a8-5c24-4044-8ffa-250971a8394c/,parsed,8,,2026-11-13T08:16:30,,
 House,20022031,Suzan K. DelBene,WA,01,2022-11-28,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20022031.pdf,parsed,7,,2026-11-13T10:43:37,text-2,0
@@ -2568,16 +2568,16 @@ House,20021989,Christopher L. Jacobs,NY,27,2022-11-16,efile,https://disclosures-
 House,20021951,Cindy Axne,IA,03,2022-11-15,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021951.pdf,parsed,4,,2026-11-13T10:43:44,text-2,0
 House,20021932,Michael C. Burgess,TX,26,2022-11-15,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021932.pdf,parsed,1,,2026-11-13T10:43:45,text-2,0
 House,20021931,Suzan K. DelBene,WA,01,2022-11-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021931.pdf,parsed,4,,2026-11-13T10:43:45,text-2,0
-House,8219277,"Charles J. ""Chuck"" Fleischmann",TN,03,2022-11-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219277.pdf,needs_ai,0,,2026-11-30T02:46:32,,0
+House,8219277,"Charles J. ""Chuck"" Fleischmann",TN,03,2022-11-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219277.pdf,parsed,15,,2026-12-07T06:48:37,ai-3,0
 House,20021962,Susie Lee,NV,03,2022-11-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021962.pdf,parsed,2,,2026-11-13T10:43:46,text-2,0
-House,8219273,Michael T. McCaul,TX,10,2022-11-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219273.pdf,needs_ai,0,,2026-11-30T02:46:33,,0
+House,8219273,Michael T. McCaul,TX,10,2022-11-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219273.pdf,review,49,,2026-12-07T06:49:33,ai-3,0
 Senate,3e37ef80-caff-4b2a-a6dd-ba4f557fd3f4,Shelley M Capito,,,2022-11-13,efile,https://efdsearch.senate.gov/search/view/ptr/3e37ef80-caff-4b2a-a6dd-ba4f557fd3f4/,parsed,10,,2026-11-13T08:16:12,,
 Senate,dc79907d-3b7a-4a2e-9a3d-e8f1625c70f6,Shelley M Capito,,,2022-11-13,efile,https://efdsearch.senate.gov/search/view/ptr/dc79907d-3b7a-4a2e-9a3d-e8f1625c70f6/,parsed,10,,2026-11-13T08:16:13,,
 House,20021973,Alan S. Lowenthal,CA,47,2022-11-12,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021973.pdf,parsed,2,,2026-11-13T10:43:47,text-2,0
 House,20021974,Alan S. Lowenthal,CA,47,2022-11-12,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021974.pdf,parsed,2,,2026-11-13T10:43:48,text-2,0
 House,20021970,Earl Blumenauer,OR,03,2022-11-10,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021970.pdf,parsed,4,,2026-11-13T10:43:49,text-2,0
 House,20021933,Josh Gottheimer,NJ,05,2022-11-10,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021933.pdf,parsed,30,,2026-11-13T10:43:50,text-2,0
-House,8219275,Rohit Khanna,CA,17,2022-11-10,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219275.pdf,needs_ai,0,,2026-11-30T02:46:33,,0
+House,8219275,Rohit Khanna,CA,17,2022-11-10,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219275.pdf,needs_review,0,answer cut off at 8000 tokens for 1 pages,2026-12-07T06:51:51,,
 House,20021968,Robert E. Latta,OH,05,2022-11-10,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021968.pdf,parsed,1,,2026-11-13T10:43:51,text-2,0
 House,20021967,Zoe Lofgren,CA,19,2022-11-10,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021967.pdf,parsed,1,,2026-11-13T10:43:52,text-2,0
 House,20021938,Kathy Manning,NC,06,2022-11-10,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021938.pdf,parsed,55,,2026-11-13T10:43:52,text-2,0
@@ -2605,7 +2605,7 @@ House,20021629,William R. Keating,MA,09,2022-10-30,efile,https://disclosures-cle
 House,20021906,Alan S. Lowenthal,CA,47,2022-10-29,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021906.pdf,parsed,2,,2026-11-13T10:44:04,text-2,0
 House,20021907,Alan S. Lowenthal,CA,47,2022-10-29,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021907.pdf,parsed,2,,2026-11-13T10:44:05,text-2,0
 House,20021864,Suzan K. DelBene,WA,01,2022-10-28,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021864.pdf,parsed,8,,2026-11-13T10:44:06,text-2,0
-House,8219266,Diana Harshbarger,TN,01,2022-10-28,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219266.pdf,needs_ai,0,,2026-11-30T02:46:34,,0
+House,8219266,Diana Harshbarger,TN,01,2022-10-28,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219266.pdf,needs_review,0,answer cut off at 8000 tokens for 1 pages,2026-12-07T07:04:47,,
 Senate,b353bbdc-ec37-4048-a7a9-9b4c94a58c7a,Rick Scott,,,2022-10-28,efile,https://efdsearch.senate.gov/search/view/ptr/b353bbdc-ec37-4048-a7a9-9b4c94a58c7a/,parsed,3,,2026-11-13T08:15:44,,
 House,20021895,Michael Garcia,CA,25,2022-10-25,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021895.pdf,parsed,1,,2026-11-13T10:44:07,text-2,0
 House,20021881,Lois Frankel,FL,21,2022-10-24,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021881.pdf,parsed,16,,2026-11-13T10:44:07,text-2,0
@@ -2622,8 +2622,8 @@ House,20021837,Nancy Pelosi,CA,12,2022-10-14,efile,https://disclosures-clerk.hou
 House,8219256,Harold Dallas Rogers,KY,05,2022-10-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219256.pdf,parsed,0,,2026-11-15T13:44:46,ai-2,0
 House,20021820,Maria Elvira Salazar,FL,27,2022-10-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021820.pdf,parsed,1,,2026-11-13T10:44:14,text-2,0
 House,20021833,Bradley S. Schneider,IL,10,2022-10-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021833.pdf,parsed,3,,2026-11-13T10:44:15,text-2,0
-House,8219250,Thomas Suozzi,NY,03,2022-10-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219250.pdf,needs_ai,0,,2026-11-30T02:46:34,,0
-House,8219244,Michael T. McCaul,TX,10,2022-10-13,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219244.pdf,needs_ai,0,,2026-11-30T02:46:35,,0
+House,8219250,Thomas Suozzi,NY,03,2022-10-14,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219250.pdf,review,18,,2026-12-07T07:07:29,ai-3,0
+House,8219244,Michael T. McCaul,TX,10,2022-10-13,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219244.pdf,review,144,,2026-12-07T07:09:12,ai-3,0
 House,20021790,Virginia Foxx,NC,05,2022-10-12,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021790.pdf,review,27,,2026-11-13T10:44:17,text-2,0
 House,20021800,David B. McKinley,WV,01,2022-10-12,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021800.pdf,parsed,8,,2026-11-13T10:44:17,text-2,0
 Senate,94a6e892-6680-4235-a4b8-655e96e2fe71,Thomas H Tuberville,,,2022-10-12,efile,https://efdsearch.senate.gov/search/view/ptr/94a6e892-6680-4235-a4b8-655e96e2fe71/,parsed,12,,2026-11-13T08:15:26,,
@@ -2637,11 +2637,11 @@ House,20021828,Kevin Hern,OK,01,2022-10-10,efile,https://disclosures-clerk.house
 House,20021424,Pete Sessions,TX,17,2022-10-10,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021424.pdf,parsed,2,,2026-11-13T10:44:24,text-2,0
 House,20021824,Alan S. Lowenthal,CA,47,2022-10-08,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021824.pdf,parsed,1,,2026-11-13T10:44:24,text-2,0
 House,20021825,Alan S. Lowenthal,CA,47,2022-10-08,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021825.pdf,parsed,1,,2026-11-13T10:44:25,text-2,0
-House,8219242,Rohit Khanna,CA,17,2022-10-07,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219242.pdf,needs_ai,0,,2026-11-30T02:46:35,,0
+House,8219242,Rohit Khanna,CA,17,2022-10-07,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219242.pdf,review,628,,2026-12-07T07:13:30,ai-3,0
 Senate,5d1db106-16dc-4cfa-bbdd-bca6f03dd5bd,JOHN BOOZMAN,,,2022-10-07,paper,https://efdsearch.senate.gov/search/view/paper/5d1db106-16dc-4cfa-bbdd-bca6f03dd5bd/,parsed,6,,2026-11-15T13:58:59,ai-2,0
 House,20021812,James R. Langevin,RI,02,2022-10-06,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021812.pdf,parsed,8,,2026-11-13T10:44:26,text-2,0
 House,20021816,Zoe Lofgren,CA,19,2022-10-06,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021816.pdf,parsed,2,,2026-11-13T10:44:27,text-2,0
-House,8219241,Kurt Schrader,OR,05,2022-10-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219241.pdf,needs_ai,0,,2026-11-30T02:46:36,,0
+House,8219241,Kurt Schrader,OR,05,2022-10-06,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219241.pdf,review,4,,2026-12-07T07:27:53,ai-3,0
 House,20021808,Earl Blumenauer,OR,03,2022-10-05,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021808.pdf,parsed,7,,2026-11-13T10:44:28,text-2,0
 House,20021793,Katherine M. Clark,MA,05,2022-10-05,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021793.pdf,parsed,1,,2026-11-13T10:44:29,text-2,0
 House,20021782,Brian Mast,FL,18,2022-10-05,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021782.pdf,parsed,1,,2026-11-13T10:44:30,text-2,0
@@ -2655,7 +2655,7 @@ House,20021779,Ron Estes,KS,04,2022-09-30,efile,https://disclosures-clerk.house.
 House,20021741,Debbie Wasserman Schultz,FL,23,2022-09-30,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021741.pdf,parsed,2,,2026-11-13T10:44:34,text-2,0
 House,20021762,Tom Rice,SC,07,2022-09-28,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021762.pdf,parsed,1,,2026-11-13T10:44:34,text-2,0
 House,8219232,Ann Wagner,MO,02,2022-09-28,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219232.pdf,parsed,2,,2026-11-15T14:00:14,ai-2,0
-House,8219228,Diana Harshbarger,TN,01,2022-09-27,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219228.pdf,needs_ai,0,,2026-11-30T02:46:36,,0
+House,8219228,Diana Harshbarger,TN,01,2022-09-27,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219228.pdf,review,17,,2026-12-07T07:28:54,ai-3,0
 House,20021743,Greg Steube,FL,17,2022-09-27,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021743.pdf,parsed,1,,2026-11-13T10:44:36,text-2,0
 House,20021696,Christopher L. Jacobs,NY,27,2022-09-26,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021696.pdf,parsed,2,,2026-11-13T10:44:36,text-2,0
 House,20021752,Ed Perlmutter,CO,07,2022-09-26,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021752.pdf,parsed,2,,2026-11-13T10:44:37,text-2,0
@@ -2665,13 +2665,13 @@ House,20021716,Michael C. Burgess,TX,26,2022-09-20,efile,https://disclosures-cle
 House,20021733,John Curtis,UT,03,2022-09-20,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021733.pdf,parsed,1,,2026-11-13T10:44:39,text-2,0
 House,20021732,Lois Frankel,FL,21,2022-09-20,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021732.pdf,parsed,10,,2026-11-13T10:44:40,text-2,0
 House,20021727,Josh Gottheimer,NJ,05,2022-09-19,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021727.pdf,parsed,1,,2026-11-13T10:44:40,text-2,0
-House,8219222,Michael T. McCaul,TX,10,2022-09-19,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219222.pdf,needs_ai,0,,2026-11-30T02:46:37,,0
+House,8219222,Michael T. McCaul,TX,10,2022-09-19,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219222.pdf,review,108,,2026-12-07T07:30:39,ai-3,0
 House,20021705,Cindy Axne,IA,03,2022-09-16,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021705.pdf,parsed,3,,2026-11-13T10:44:42,text-2,0
 House,20021676,Josh Gottheimer,NJ,05,2022-09-16,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021676.pdf,parsed,30,,2026-11-13T10:44:42,text-2,0
 Senate,7c29d4eb-ec9a-4a28-b1ba-7067fe97afc3,Susan M Collins,,,2022-09-16,efile,https://efdsearch.senate.gov/search/view/ptr/7c29d4eb-ec9a-4a28-b1ba-7067fe97afc3/,parsed,1,,2026-11-13T08:14:54,,
 House,20021704,Kevin Hern,OK,01,2022-09-15,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021704.pdf,parsed,8,,2026-11-13T10:44:43,text-2,0
 House,8219218,Harold Dallas Rogers,KY,05,2022-09-15,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219218.pdf,parsed,0,,2026-11-15T14:04:24,ai-2,0
-House,8219219,Thomas Suozzi,NY,03,2022-09-15,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219219.pdf,needs_ai,0,,2026-11-30T02:46:37,,0
+House,8219219,Thomas Suozzi,NY,03,2022-09-15,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219219.pdf,parsed,3,,2026-12-07T07:34:34,ai-3,0
 Senate,7718a62c-639e-4cf9-bcb8-00eb421ac444,Thomas H Tuberville,,,2022-09-15,efile,https://efdsearch.senate.gov/search/view/ptr/7718a62c-639e-4cf9-bcb8-00eb421ac444/,parsed,37,,2026-11-13T08:14:51,,
 House,20021691,Michael Patrick Guest,MS,03,2022-09-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021691.pdf,parsed,1,,2026-11-13T10:44:45,text-2,0
 House,20021695,Kathy Manning,NC,06,2022-09-14,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021695.pdf,parsed,79,,2026-11-13T10:44:46,text-2,0
@@ -2688,7 +2688,7 @@ House,8219209,Trey Hollingsworth,IN,09,2022-09-09,paper,https://disclosures-cler
 House,20021667,Christopher L. Jacobs,NY,27,2022-09-09,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021667.pdf,parsed,43,,2026-11-13T10:44:55,text-2,0
 House,20021675,Nancy Pelosi,CA,12,2022-09-09,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021675.pdf,parsed,1,,2026-11-13T10:44:56,text-2,0
 House,20021630,Virginia Foxx,NC,05,2022-09-08,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021630.pdf,parsed,57,,2026-11-13T10:44:57,text-2,0
-House,8219207,Rohit Khanna,CA,17,2022-09-08,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219207.pdf,needs_ai,0,,2026-11-30T02:46:38,,0
+House,8219207,Rohit Khanna,CA,17,2022-09-08,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219207.pdf,review,362,,2026-12-07T07:35:32,ai-3,0
 House,20021669,James R. Langevin,RI,02,2022-09-08,efile,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021669.pdf,parsed,8,,2026-11-13T10:44:58,text-2,0
 House,8219205,Kurt Schrader,OR,05,2022-09-07,paper,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/8219205.pdf,parsed,7,,2026-11-15T14:12:58,ai-2,0
 Senate,7f733a14-a6be-4cc1-af27-c4f059fedb3f,RICHARD BLUMENTHAL,,,2022-09-07,paper,https://efdsearch.senate.gov/search/view/paper/7f733a14-a6be-4cc1-af27-c4f059fedb3f/,parsed,31,,2026-11-15T14:13:24,ai-2,0

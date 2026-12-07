@@ -1085,17 +1085,22 @@ F000450,F000450,Virginia Foxx,DUK,Duke Energy Corporation,Utilities,10115,0.73,2
 F000450,F000450,Virginia Foxx,SIRE,Sisecam Resources LP Common Units representing limited partner interests,,8000,0.58,2021-03-30,2023-05-26,Reduce,Dependent=100,False,,cost
 F000450,F000450,Virginia Foxx,AAIC$B,Arlington Asset Investment Corp 7.00% (AAIC$B),,8000,0.58,2021-03-31,2021-03-31,Buy,Joint=100,False,,cost
 F000450,F000450,Virginia Foxx,DISCA,"Discovery, Inc. - Series A",,7048,0.51,2022-02-24,2022-02-24,Buy,Joint=100,False,,2022-04-08
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",ACN,Accenture PLC Ireland SHS CL A,Industrials,42349,17.41,2026-02-23,2026-02-23,Buy,Joint=100,False,,2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",UNH,United Health Group Inc Com,Health Care,41389,17.02,2026-02-20,2026-02-20,Buy,Joint=100,True,"House Approps: Labor, HHS, Education",2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",ZTS,Zoetis Inc,Health Care,32669,13.43,2026-06-09,2026-06-09,Buy,Joint=100,True,"House Approps: Labor, HHS, Education",2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",GRMN,GARMIN LTD SHS ISIN#CH0114405 (GRMN),Defense & Aerospace,25199,10.36,2023-04-10,2023-04-10,Buy,Self=100,True,"House Approps: Defense; House Science, Space, and Technology",2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",ADBE,Adobe Sys Inc Com,Technology,22806,9.38,2025-01-28,2026-02-20,Add,Joint=100,True,"House Science, Space, and Technology",2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",MMM,3M CO COM (MMM),Health Care,20946,8.61,2023-04-10,2023-04-10,Buy,Self=100,True,"House Approps: Labor, HHS, Education",2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",SNOW,Snowflake Inc - SNOW,Technology,17064,7.02,2024-07-09,2024-07-09,Buy,Joint=100,True,"House Science, Space, and Technology",2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",PNFP,PINNACLE FINL PARTNERS INC CO (PNFP),Financials,14608,6.01,2023-04-10,2023-04-10,Buy,Self=100,False,,2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",VZ,Verizon Communications Inc - VZ,Communications,10752,4.42,2025-01-28,2025-01-28,Buy,Joint=100,False,,2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",TROW,Price T Rowe Group Inc TROW,Financials,8940,3.68,2023-04-10,2025-04-02,Reduce,Self=100,False,,2026-12-04
-F000459,F000459,"Charles J. ""Chuck"" Fleischmann",NOW,Servicenow Inc Com,Technology,6481,2.66,2026-02-20,2026-02-20,Buy,Joint=100,True,"House Science, Space, and Technology",2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",ACN,Accenture PLC Ireland SHS CL A,Industrials,42349,13.76,2026-02-23,2026-02-23,Buy,Joint=100,False,,2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",UNH,United Health Group Inc Com,Health Care,41389,13.45,2026-02-20,2026-02-20,Buy,Joint=100,True,"House Approps: Labor, HHS, Education",2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",ZTS,Zoetis Inc,Health Care,32669,10.62,2026-06-09,2026-06-09,Buy,Joint=100,True,"House Approps: Labor, HHS, Education",2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",SLYG,SPDR SER TR S&P 600 SMALL CAP (SLYG),,32500,10.56,2023-01-23,2023-01-23,Buy,Joint=100,False,,cost
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",GRMN,GARMIN LTD SHS ISIN#CH0114405 (GRMN),Defense & Aerospace,25199,8.19,2023-04-10,2023-04-10,Buy,Self=100,True,"House Approps: Defense; House Science, Space, and Technology",2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",ADBE,Adobe Sys Inc Com,Technology,22806,7.41,2025-01-28,2026-02-20,Add,Joint=100,True,"House Science, Space, and Technology",2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",MMM,3M CO COM (MMM),Health Care,20946,6.81,2023-04-10,2023-04-10,Buy,Self=100,True,"House Approps: Labor, HHS, Education",2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",SNOW,Snowflake Inc - SNOW,Technology,17064,5.55,2024-07-09,2024-07-09,Buy,Joint=100,True,"House Science, Space, and Technology",2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",PNFP,PINNACLE FINL PARTNERS INC CO (PNFP),Financials,14608,4.75,2023-04-10,2023-04-10,Buy,Self=100,False,,2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",VZ,Verizon Communications Inc - VZ,Communications,10752,3.49,2025-01-28,2025-01-28,Buy,Joint=100,False,,2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",TROW,Price T Rowe Group Inc TROW,Financials,8940,2.91,2023-04-10,2025-04-02,Reduce,Self=100,False,,2026-12-04
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",XLI,SELECT SECTOR SPDR TR INDL (XLI),,8000,2.6,2023-01-23,2023-01-23,Buy,Joint=100,False,,cost
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",CALF,PACER FDS TR PACER US SMALL C (CALF),,8000,2.6,2023-01-23,2023-01-23,Buy,Joint=100,False,,cost
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",SPDW,SPDR INDEX SHS FDS SPDR PORT (SPDW),,8000,2.6,2023-01-23,2023-01-23,Buy,Joint=100,False,,cost
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",XME,SPDR SER TR S&P METALS & MNG (XME),,8000,2.6,2023-01-23,2023-01-23,Buy,Joint=100,False,,cost
+F000459,F000459,"Charles J. ""Chuck"" Fleischmann",NOW,Servicenow Inc Com,Technology,6481,2.11,2026-02-20,2026-02-20,Buy,Joint=100,True,"House Science, Space, and Technology",2026-12-04
 F000462,F000462,Lois Frankel,SHV,iShares Short Treasury Bond ETF,,27768,100.0,2023-08-04,2023-08-09,Add,Self=100,False,,2026-12-04
 F000472,F000472,Scott Scott Franklin,LMT,Lockheed Martin Corporation Common Stock,Defense & Aerospace,213867,11.39,2022-09-12,2025-02-18,Add,Self=90;Spouse=10,True,"House Approps: Military Construction and VA; House Science, Space, and Technology",2026-12-04
 F000472,F000472,Scott Scott Franklin,AMGN,Amgen Inc. - Common Stock,Health Care,151175,8.05,2024-08-02,2024-08-07,Add,Self=91;Spouse=9,True,House Approps: Agriculture and FDA; House Approps: Military Construction and VA,2026-12-04
@@ -1489,17 +1494,30 @@ H001082,H001082,Kevin Hern,KO,Coca-Cola Company,Consumer Staples,8736,0.82,2023-
 H001082,H001082,Kevin Hern,TIP,iShares TIPS Bond ETF,,8588,0.81,2022-07-08,2022-07-08,Buy,Joint=100,False,,2026-12-04
 H001082,H001082,Kevin Hern,ARGO,"Argo Group International Holdings, Ltd.",,8120,0.76,2023-06-20,2023-06-20,Buy,Joint=100,False,,2023-11-15
 H001082,H001082,Kevin Hern,RTN,Raytheon Company,,8000,0.75,2022-12-15,2022-12-15,Buy,Joint=100,False,,cost
-H001086,H001086,Diana Harshbarger,MCK,MCKESSON CORP,Health Care,70937,21.37,2022-10-21,2022-10-21,Add,Spouse=33;Self=33;Joint=33,True,House Energy and Commerce,2026-12-04
-H001086,H001086,Diana Harshbarger,ADI,Analog Devices Inc,Technology,55924,16.85,2022-11-21,2022-12-28,Add,Spouse=67;Joint=33,True,House Energy and Commerce,2026-12-04
-H001086,H001086,Diana Harshbarger,ABBV,ABBVIE INC,Health Care,42284,12.74,2021-12-20,2021-12-20,Add,Self=50;Joint=50,True,House Energy and Commerce,2026-12-04
-H001086,H001086,Diana Harshbarger,LMT,LOCKHEED MARTIN CORP,Defense & Aerospace,37023,11.15,2022-10-21,2022-10-21,Add,Joint=33;Self=33;Spouse=33,False,,2026-12-04
-H001086,H001086,Diana Harshbarger,DPZ,DOMINO'S PIZZA INC,Consumer Staples,28450,8.57,2022-10-21,2022-10-21,Add,Self=33;Spouse=33;Joint=33,False,,2026-12-04
-H001086,H001086,Diana Harshbarger,ILMN,Illumina Inc,Technology,27277,8.22,2022-12-28,2022-12-28,Add,Spouse=33;Joint=33;Self=33,True,House Energy and Commerce,2026-12-04
-H001086,H001086,Diana Harshbarger,ACM,AECOM,Industrials,18709,5.64,2022-03-17,2022-03-17,Add,Self=50;Spouse=50,False,,2026-12-04
-H001086,H001086,Diana Harshbarger,JNJ,JOHNSON & JOHNSON,Health Care,13642,4.11,2022-06-07,2022-06-07,Buy,Joint=100,True,House Energy and Commerce,2026-12-04
-H001086,H001086,Diana Harshbarger,WTW,Willis Towers Watson PLC,Financials,13432,4.05,2022-02-17,2022-02-17,Buy,Joint=100,False,,2026-12-04
-H001086,H001086,Diana Harshbarger,AMZN,AMAZON.COM INC,Consumer Discretionary,12950,3.9,2022-03-17,2022-03-17,Buy,Joint=100,False,,2026-12-04
-H001086,H001086,Diana Harshbarger,ORCL,ORACLE CORP,Technology,11355,3.42,2022-06-06,2022-06-08,Reduce,Joint=100,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,ADI,ANALOG DEVICES INC,Technology,93275,15.77,2022-11-21,2022-12-28,Add,Self=40;Spouse=40;Joint=20,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,MCK,MCKESSON CORP,Health Care,70937,11.99,2022-10-21,2022-10-21,Add,Self=33;Spouse=33;Joint=33,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,ABBV,ABBVIE INC,Health Care,42284,7.15,2021-12-20,2021-12-20,Add,Self=50;Joint=50,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,LMT,LOCKHEED MARTIN CORP,Defense & Aerospace,37023,6.26,2022-10-21,2022-10-21,Add,Joint=33;Self=33;Spouse=33,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,ILMN,ILLUMINA INC,Technology,36370,6.15,2022-12-28,2022-12-28,Add,Self=50;Spouse=25;Joint=25,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,AMZN,Amazon.com Inc,Consumer Discretionary,30016,5.07,2022-03-17,2022-10-21,Add,Joint=100,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,DPZ,DOMINO'S PIZZA INC,Consumer Staples,28450,4.81,2022-10-21,2022-10-21,Add,Self=33;Spouse=33;Joint=33,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,WMT,Walmart Inc,Consumer Discretionary,23303,3.94,2022-10-21,2022-10-21,Buy,Self=100,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,JPM,JPMORGAN CHASE & CO,Financials,21223,3.59,2022-12-07,2022-12-07,Buy,Self=100,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,MDT,Medtronic PLC,Health Care,19587,3.31,2022-10-26,2022-10-26,Add,Spouse=50;Joint=50,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,NOC,Northrop Grumman Corp,Defense & Aerospace,19268,3.26,2022-10-21,2022-10-21,Add,Spouse=50;Joint=50,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,ACM,AECOM,Industrials,18709,3.16,2022-03-17,2022-03-17,Add,Self=50;Spouse=50,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,MSI,MOTOROLA SOLUTIONS INC,Technology,17432,2.95,2022-11-30,2022-11-30,Buy,Joint=100,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,MSFT,Microsoft Corp,Technology,16113,2.72,2022-10-26,2022-10-26,Buy,Self=100,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,KO,Coca-Cola Co/The,Consumer Staples,15461,2.61,2022-10-21,2022-10-21,Buy,Self=100,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,JNJ,JOHNSON & JOHNSON,Health Care,13642,2.31,2022-06-07,2022-06-07,Buy,Joint=100,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,WTW,Willis Towers Watson PLC,Financials,13432,2.27,2022-02-17,2022-02-17,Buy,Joint=100,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,AEE,Ameren Corporation,Utilities,13200,2.23,2022-06-14,2022-10-24,Buy,Self=100,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,ORCL,ORACLE CORP,Technology,11355,1.92,2022-06-06,2022-06-08,Reduce,Joint=100,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,QSR,RESTAURANT BRANDS INTERN,Consumer Discretionary,11050,1.87,2022-12-07,2022-12-07,Buy,Joint=100,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,AZO,AutoZone Inc,Consumer Discretionary,10938,1.85,2022-10-21,2022-10-21,Buy,Self=100,False,,2026-12-04
+H001086,H001086,Diana Harshbarger,EW,Edwards Lifesciences Corp,Health Care,9982,1.69,2022-10-27,2022-10-27,Buy,Spouse=100,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,ADSK,AUTODESK INC,Technology,9262,1.57,2022-11-22,2022-11-22,Buy,Joint=100,True,House Energy and Commerce,2026-12-04
+H001086,H001086,Diana Harshbarger,LPLA,LPL Financial Holdings Inc,Financials,9214,1.56,2022-10-24,2022-10-24,Buy,Spouse=100,False,,2026-12-04
 H001094,H001094,Valerie Hoyle,VRT,"Vertiv Holdings, LLC Class A Common Stock",Technology,13501,12.68,2024-10-29,2024-10-29,Buy,Spouse=100,False,,2026-12-04
 H001094,H001094,Valerie Hoyle,CF,"CF Industries Holdings, Inc. Common Stock",Materials,12425,11.67,2024-10-29,2024-10-29,Buy,Spouse=100,True,House Natural Resources,2026-12-04
 H001094,H001094,Valerie Hoyle,KNX,Knight-Swift Transportation Holdings Inc.,Transportation,11732,11.01,2025-06-26,2025-06-26,Buy,Spouse=100,True,House Transportation and Infrastructure,2026-12-04
@@ -1646,156 +1664,158 @@ K000383,K000383,"Angus S King, Jr.",LOW,"Lowe's Companies, Inc. Common Stock",Co
 K000383,K000383,"Angus S King, Jr.",JPM,JP Morgan Chase & Company,Financials,8951,4.34,2025-07-21,2025-07-21,Buy,Spouse=100,False,,2026-12-04
 K000383,K000383,"Angus S King, Jr.",BAC,Bank of America Corp,Financials,8154,3.95,2025-07-21,2025-07-21,Buy,Spouse=100,False,,2026-12-04
 K000383,K000383,"Angus S King, Jr.",NVDA,Nvidia Corp,Technology,6506,3.15,2025-07-21,2025-07-21,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,NVDA,NVIDIA CORPORATION CMN,Technology,584084,3.21,2022-05-10,2026-10-07,Reduce,Spouse=94;Dependent=4;Self=2,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,PLTR,PALANTIR TECHNOLOGIES INC CMN CLASS A,Technology,352985,1.94,2022-05-10,2026-07-20,Add,Dependent=77;Spouse=23,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,PANW,PALO ALTO NETWORKS INC. CMN,Technology,314436,1.73,2023-08-03,2026-05-21,Add,Dependent=55;Spouse=37;Self=8,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,DELL,DELL TECHNOLOGIES INC CMN CLASS C,Technology,224210,1.23,2022-05-10,2026-10-28,Reduce,Dependent=99;Spouse=1,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,WMT,WALMART INC CMN,Consumer Discretionary,217910,1.2,2022-11-02,2026-10-13,Add,Dependent=83;Spouse=9;Self=8,False,,2026-12-04
-K000389,K000389,Rohit Khanna,V,VISA INC. CMN CLASS A,Industrials,214849,1.18,2022-08-23,2026-09-25,Add,Dependent=51;Spouse=49,False,,2026-12-04
-K000389,K000389,Rohit Khanna,KO,COCA COLA COMPANY (THE) CMN,Consumer Staples,206700,1.14,2022-05-10,2026-09-04,Add,Spouse=54;Dependent=46,False,,2026-12-04
-K000389,K000389,Rohit Khanna,TSLA,TESLA INC. CMN,Consumer Discretionary,204299,1.12,2022-08-23,2026-09-25,Add,Dependent=77;Spouse=23,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MPWR,MONOLITHIC POWER SYSTEMS INC CMN,Technology,197284,1.08,2022-05-10,2026-10-13,Add,Dependent=100,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,FTNT,FORTINET INC CMN,Technology,186070,1.02,2022-06-17,2026-08-10,Reduce,Dependent=70;Self=20;Spouse=10,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,UBER,UBER TECHNOLOGIES INC CMN,Industrials,184957,1.02,2023-07-17,2026-10-07,Reduce,Dependent=54;Spouse=42;Self=4,False,,2026-12-04
-K000389,K000389,Rohit Khanna,GEHC,GE HEALTHCARE TECHNOLOGIES INC CMN,Health Care,175868,0.97,2023-10-10,2026-10-08,Add,Spouse=65;Dependent=35,False,,2026-12-04
-K000389,K000389,Rohit Khanna,APH,AMPHENOL CORP CL A (NEW) CMN CLASS A,Technology,161460,0.89,2022-05-23,2026-10-02,Add,Dependent=50;Spouse=37;Self=13,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,AMD,ADVANCED MICRO DEVICES INC CMN,Technology,161768,0.89,2022-11-02,2026-09-04,Add,Spouse=73;Dependent=27,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,BKNG,BOOKING HOLDINGS INC CMN,Transportation,158156,0.87,2022-05-23,2026-10-07,Add,Dependent=74;Spouse=20;Self=6,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CAT,CATERPILLAR INC (DELAWARE) CMN,Industrials,157762,0.87,2023-08-07,2025-05-19,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CHWY,CHEWY INC CMN CLASS A,Consumer Discretionary,153997,0.85,2022-05-10,2026-09-28,Add,Spouse=70;Dependent=30,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CSCO,CISCO SYSTEMS INC. CMN,Technology,150477,0.83,2022-05-23,2026-09-25,Add,Dependent=72;Self=23;Spouse=5,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,COST,COSTCO WHOLESALE CORPORATION CMN,Consumer Discretionary,144942,0.8,2022-11-02,2026-10-12,Add,Dependent=51;Spouse=40;Self=9,False,,2026-12-04
-K000389,K000389,Rohit Khanna,INTC,INTEL CORPORATION CMN,Technology,138530,0.76,2022-08-23,2026-09-04,Add,Dependent=57;Spouse=27;Self=16,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,PEP,PEPSICO INC CMN,Consumer Staples,138239,0.76,2022-12-06,2026-10-07,Add,Spouse=76;Dependent=24,False,,2026-12-04
-K000389,K000389,Rohit Khanna,NET,"CLOUDFLARE, INC. CMN CLASS A",Technology,132482,0.73,2022-08-23,2026-05-21,Add,Dependent=100,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,ADI,ANALOG DEVICES INC. CMN,Technology,122011,0.67,2022-06-16,2026-09-04,Add,Dependent=87;Spouse=13,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,GOOGL,ALPHABET INC. CMN CLASS A,Technology,122213,0.67,2023-02-08,2025-05-19,Add,Dependent=100,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,MU,MICRON TECHNOLOGY INC COM,Technology,119753,0.66,2022-08-23,2026-10-21,Add,Self=89;Spouse=5;Dependent=5,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,AXP,AMERICAN EXPRESS CO CMN,Financials,117917,0.65,2022-05-23,2026-10-02,Add,Dependent=56;Spouse=36;Self=8,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CMI,CUMMINS INC COMMON STOCK,Industrials,116139,0.64,2024-06-20,2026-02-05,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ABBV,ABBVIE INC CMN,Health Care,115164,0.63,2022-05-10,2026-10-07,Add,Dependent=50;Spouse=38;Self=13,False,,2026-12-04
-K000389,K000389,Rohit Khanna,BLK,BLACKROCK INC COM,Financials,109243,0.6,2022-06-16,2025-04-04,Add,Dependent=73;Spouse=27,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ST,SENSATA TECHNOLOGIES HOLDING PLC CMN,Technology,109468,0.6,2022-12-01,2025-05-08,Add,Spouse=84;Dependent=16,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,NVDA,NVIDIA CORPORATION CMN,Technology,584084,3.16,2022-05-10,2026-10-07,Reduce,Spouse=94;Dependent=4;Self=2,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,PLTR,PALANTIR TECHNOLOGIES INC CMN CLASS A,Technology,352985,1.91,2022-05-10,2026-07-20,Add,Dependent=77;Spouse=23,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,PANW,PALO ALTO NETWORKS INC. CMN,Technology,314436,1.7,2022-11-03,2026-05-21,Add,Dependent=55;Spouse=37;Self=8,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,DELL,DELL TECHNOLOGIES INC CMN CLASS C,Technology,224210,1.21,2022-05-10,2026-10-28,Reduce,Dependent=99;Spouse=1,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,TSLA,TESLA INC. CMN,Consumer Discretionary,222307,1.2,2022-08-23,2026-09-25,Add,Dependent=79;Spouse=21,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WMT,WALMART INC CMN,Consumer Discretionary,217910,1.18,2022-11-02,2026-10-13,Add,Dependent=83;Spouse=9;Self=8,False,,2026-12-04
+K000389,K000389,Rohit Khanna,V,VISA INC. CMN CLASS A,Industrials,214849,1.16,2022-08-23,2026-09-25,Add,Dependent=51;Spouse=49,False,,2026-12-04
+K000389,K000389,Rohit Khanna,KO,COCA COLA COMPANY (THE) CMN,Consumer Staples,206700,1.12,2022-05-10,2026-09-04,Add,Spouse=54;Dependent=46,False,,2026-12-04
+K000389,K000389,Rohit Khanna,COST,COSTCO WHOLESALE CORPORATION CMN,Consumer Discretionary,205266,1.11,2022-11-02,2026-10-12,Add,Dependent=65;Spouse=29;Self=6,False,,2026-12-04
+K000389,K000389,Rohit Khanna,UBER,UBER TECHNOLOGIES INC CMN,Industrials,203604,1.1,2022-12-05,2026-10-07,Reduce,Dependent=59;Spouse=38;Self=4,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MPWR,MONOLITHIC POWER SYSTEMS INC CMN,Technology,197284,1.07,2022-05-10,2026-10-13,Add,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,FTNT,FORTINET INC CMN,Technology,186070,1.01,2022-06-17,2026-08-10,Reduce,Dependent=70;Self=20;Spouse=10,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,GEHC,GE HEALTHCARE TECHNOLOGIES INC CMN,Health Care,175868,0.95,2023-01-11,2026-10-08,Add,Spouse=65;Dependent=35,False,,2026-12-04
+K000389,K000389,Rohit Khanna,APH,AMPHENOL CORP CL A (NEW) CMN CLASS A,Technology,161460,0.87,2022-05-23,2026-10-02,Add,Dependent=50;Spouse=37;Self=13,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,AMD,ADVANCED MICRO DEVICES INC CMN,Technology,161768,0.87,2022-11-02,2026-09-04,Add,Spouse=73;Dependent=27,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,BKNG,BOOKING HOLDINGS INC CMN,Transportation,158156,0.86,2022-05-23,2026-10-07,Add,Dependent=74;Spouse=20;Self=6,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CAT,CATERPILLAR INC (DELAWARE) CMN,Industrials,157762,0.85,2023-08-07,2025-05-19,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,INTC,INTEL CORPORATION CMN,Technology,154795,0.84,2022-08-23,2026-09-04,Add,Dependent=61;Spouse=24;Self=15,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,CHWY,CHEWY INC CMN CLASS A,Consumer Discretionary,153997,0.83,2022-05-10,2026-09-28,Add,Spouse=70;Dependent=30,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CSCO,CISCO SYSTEMS INC. CMN,Technology,150477,0.81,2022-05-23,2026-09-25,Add,Dependent=72;Self=23;Spouse=5,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,PEP,PEPSICO INC CMN,Consumer Staples,138239,0.75,2022-09-15,2026-10-07,Add,Spouse=76;Dependent=24,False,,2026-12-04
+K000389,K000389,Rohit Khanna,NET,"CLOUDFLARE, INC. CMN CLASS A",Technology,132482,0.72,2022-08-23,2026-05-21,Add,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,ADI,ANALOG DEVICES INC. CMN,Technology,122011,0.66,2022-01-03,2026-09-04,Add,Dependent=87;Spouse=13,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,GOOGL,ALPHABET INC. CMN CLASS A,Technology,122213,0.66,2022-12-05,2025-05-19,Add,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,MU,MICRON TECHNOLOGY INC COM,Technology,119753,0.65,2022-08-23,2026-10-21,Add,Self=89;Spouse=5;Dependent=5,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,AXP,AMERICAN EXPRESS CO CMN,Financials,117917,0.64,2022-05-23,2026-10-02,Add,Dependent=56;Spouse=36;Self=8,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CMI,CUMMINS INC COMMON STOCK,Industrials,116139,0.63,2024-06-20,2026-02-05,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ABBV,ABBVIE INC CMN,Health Care,115164,0.62,2022-05-10,2026-10-07,Add,Dependent=50;Spouse=38;Self=13,False,,2026-12-04
+K000389,K000389,Rohit Khanna,BLK,BLACKROCK INC COM,Financials,109243,0.59,2022-06-16,2025-04-04,Add,Dependent=73;Spouse=27,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ODFL,OLD DOMINION FREIGHT LINE INC CMN,Transportation,108328,0.59,2022-06-27,2026-10-07,Add,Dependent=69;Spouse=31,False,,2026-12-04
-K000389,K000389,Rohit Khanna,TER,TERADYNE INC CMN,Technology,105656,0.58,2022-08-23,2026-05-01,Add,Dependent=93;Spouse=7,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,HUM,HUMANA INC CMN,Health Care,102577,0.56,2022-05-10,2026-10-13,Add,Dependent=63;Spouse=37,False,,2026-12-04
-K000389,K000389,Rohit Khanna,JNJ,JOHNSON & JOHNSON CMN,Health Care,102503,0.56,2022-05-10,2026-10-07,Reduce,Dependent=71;Self=29,False,,2026-12-04
-K000389,K000389,Rohit Khanna,AMRZ,AMRIZE LTD CMN,Materials,101247,0.56,2025-10-01,2026-08-12,Add,Spouse=93;Dependent=7,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ST,SENSATA TECHNOLOGIES HOLDING PLC CMN,Technology,109468,0.59,2022-12-01,2025-05-08,Add,Spouse=84;Dependent=16,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,TER,TERADYNE INC CMN,Technology,105656,0.57,2022-08-23,2026-05-01,Add,Dependent=93;Spouse=7,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,HUM,HUMANA INC CMN,Health Care,102577,0.55,2022-05-10,2026-10-13,Add,Dependent=63;Spouse=37,False,,2026-12-04
+K000389,K000389,Rohit Khanna,JNJ,JOHNSON & JOHNSON CMN,Health Care,102503,0.55,2022-05-10,2026-10-07,Reduce,Dependent=71;Self=29,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CHD,CHURCH & DWIGHT CO INC CMN,Consumer Staples,101072,0.55,2022-05-23,2026-09-11,Reduce,Spouse=89;Dependent=11,False,,2026-12-04
-K000389,K000389,Rohit Khanna,AMZN,AMAZON COM INC CMN,Consumer Discretionary,98812,0.54,2022-05-05,2026-10-02,Reduce,Dependent=51;Spouse=49,False,,2026-12-04
-K000389,K000389,Rohit Khanna,UNH,UNITEDHEALTH GROUP INCORPORATED CMN,Health Care,98008,0.54,2022-05-10,2026-08-24,Reduce,Spouse=47;Dependent=46;Self=6,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MO,ALTRIA GROUP INC. CMN,Consumer Staples,97639,0.54,2022-06-27,2026-09-04,Add,Spouse=77;Dependent=23,False,,2026-12-04
-K000389,K000389,Rohit Khanna,DOV,DOVER CORPORATION CMN,Industrials,96574,0.53,2022-05-10,2026-09-11,Add,Spouse=91;Dependent=9,False,,2026-12-04
-K000389,K000389,Rohit Khanna,URBN,URBAN OUTFITTERS INC CMN,Consumer Discretionary,96574,0.53,2023-06-01,2023-10-02,Add,Spouse=83;Dependent=17,False,,2026-12-04
-K000389,K000389,Rohit Khanna,FTV,FORTIVE CORPORATION CMN,Technology,92416,0.51,2023-03-30,2026-01-29,Add,Dependent=89;Spouse=11,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,ON,ON SEMICONDUCTOR CORPORATION CMN,Technology,91342,0.5,2022-05-10,2026-10-13,Add,Dependent=53;Spouse=37;Self=9,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,TJX,TJX COMPANIES INC (NEW) CMN,Consumer Discretionary,90958,0.5,2022-08-23,2026-09-25,Add,Spouse=47;Dependent=40;Self=13,False,,2026-12-04
-K000389,K000389,Rohit Khanna,KHC,THE KRAFT HEINZ CO CMN,Consumer Staples,90354,0.5,2023-03-24,2026-04-13,Add,Dependent=78;Spouse=22,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MSI,MOTOROLA SOLUTIONS INC CMN,Technology,91331,0.5,2023-09-06,2026-09-25,Add,Dependent=78;Spouse=22,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,CRWD,"CROWDSTRIKE HOLDINGS, INC. CMN",Technology,89451,0.49,2024-06-20,2026-04-24,Add,Spouse=45;Self=28;Dependent=27,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,AMRZ,AMRIZE LTD CMN,Materials,101247,0.55,2025-10-01,2026-08-12,Add,Spouse=93;Dependent=7,False,,2026-12-04
+K000389,K000389,Rohit Khanna,AMZN,AMAZON COM INC CMN,Consumer Discretionary,98812,0.53,2022-05-05,2026-10-02,Reduce,Dependent=51;Spouse=49,False,,2026-12-04
+K000389,K000389,Rohit Khanna,UNH,UNITEDHEALTH GROUP INCORPORATED CMN,Health Care,98008,0.53,2022-05-10,2026-08-24,Reduce,Spouse=47;Dependent=46;Self=6,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MO,ALTRIA GROUP INC. CMN,Consumer Staples,97639,0.53,2022-06-27,2026-09-04,Add,Spouse=77;Dependent=23,False,,2026-12-04
+K000389,K000389,Rohit Khanna,DOV,DOVER CORPORATION CMN,Industrials,96574,0.52,2022-05-10,2026-09-11,Add,Spouse=91;Dependent=9,False,,2026-12-04
+K000389,K000389,Rohit Khanna,URBN,URBAN OUTFITTERS INC CMN,Consumer Discretionary,96574,0.52,2022-11-01,2023-10-02,Add,Spouse=83;Dependent=17,False,,2026-12-04
+K000389,K000389,Rohit Khanna,FTV,FORTIVE CORPORATION CMN,Technology,92416,0.5,2023-03-30,2026-01-29,Add,Dependent=89;Spouse=11,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,ON,ON SEMICONDUCTOR CORPORATION CMN,Technology,91342,0.49,2022-05-10,2026-10-13,Add,Dependent=53;Spouse=37;Self=9,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,TJX,TJX COMPANIES INC (NEW) CMN,Consumer Discretionary,90958,0.49,2022-08-23,2026-09-25,Add,Spouse=47;Dependent=40;Self=13,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MSI,MOTOROLA SOLUTIONS INC CMN,Technology,91331,0.49,2022-11-03,2026-09-25,Add,Dependent=78;Spouse=22,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,KHC,THE KRAFT HEINZ CO CMN,Consumer Staples,90354,0.49,2023-03-24,2026-04-13,Add,Dependent=78;Spouse=22,False,,2026-12-04
 K000389,K000389,Rohit Khanna,DIS,WALT DISNEY COMPANY (THE) CMN,Communications,87907,0.48,2022-05-23,2026-08-03,Add,Dependent=51;Spouse=36;Self=12,False,,2026-12-04
 K000389,K000389,Rohit Khanna,VZ,VERIZON COMMUNICATIONS INC CMN,Communications,88025,0.48,2022-11-02,2026-10-07,Reduce,Dependent=62;Spouse=38,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ELAN,ELANCO ANIMAL HEALTH INCORPORATED CMN,Health Care,87882,0.48,2022-12-07,2026-08-04,Reduce,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,EXPE,EXPEDIA GROUP INC CMN,Transportation,86824,0.48,2023-11-03,2026-05-27,Add,Dependent=72;Self=18;Spouse=11,False,,2026-12-04
-K000389,K000389,Rohit Khanna,PFG,"PRINCIPAL FINANCIAL GROUP, INC CMN",Financials,85681,0.47,2023-08-03,2026-04-24,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ELV,ELEVANCE HEALTH INC CMN,Health Care,83172,0.46,2022-12-06,2026-07-20,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WFC,WELLS FARGO & COMPANY CMN,Financials,83153,0.46,2022-12-15,2025-05-19,Add,Spouse=76;Dependent=24,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MRK,MERCK & CO INC CMN,Health Care,81790,0.45,2022-05-10,2026-10-07,Add,Dependent=60;Spouse=40,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WAT,WATERS CORPORATION COMMON STOCK,Technology,81356,0.45,2022-05-10,2026-06-02,Reduce,Dependent=70;Spouse=30,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,TPR,TAPESTRY INC. CMN,Consumer Discretionary,80197,0.44,2022-05-10,2026-09-04,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CRWD,"CROWDSTRIKE HOLDINGS, INC. CMN",Technology,89451,0.48,2022-11-03,2026-04-24,Add,Spouse=45;Self=28;Dependent=27,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,ELAN,ELANCO ANIMAL HEALTH INCORPORATED CMN,Health Care,87882,0.48,2022-11-15,2026-08-04,Reduce,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,EXPE,EXPEDIA GROUP INC CMN,Transportation,86824,0.47,2022-11-03,2026-05-27,Add,Dependent=72;Self=18;Spouse=11,False,,2026-12-04
+K000389,K000389,Rohit Khanna,PFG,"PRINCIPAL FINANCIAL GROUP, INC CMN",Financials,85681,0.46,2023-08-03,2026-04-24,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ELV,ELEVANCE HEALTH INC CMN,Health Care,83172,0.45,2022-12-06,2026-07-20,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WFC,WELLS FARGO & COMPANY CMN,Financials,83153,0.45,2023-09-13,2025-05-19,Add,Spouse=76;Dependent=24,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MRK,MERCK & CO INC CMN,Health Care,81790,0.44,2022-05-10,2026-10-07,Add,Dependent=60;Spouse=40,False,,2026-12-04
 K000389,K000389,Rohit Khanna,IVZ,INVESCO LTD. CMN,Financials,80529,0.44,2022-05-10,2026-05-27,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,BRK.B,BERKSHIRE HATHAWAY INC. CLASS B,Financials,80255,0.44,2023-02-10,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WAT,WATERS CORPORATION COMMON STOCK,Technology,81356,0.44,2022-05-10,2026-06-02,Reduce,Dependent=70;Spouse=30,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,TPR,TAPESTRY INC. CMN,Consumer Discretionary,80197,0.43,2022-05-10,2026-09-04,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,BRK.B,BERKSHIRE HATHAWAY INC. CLASS B,Financials,80255,0.43,2023-01-11,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,SGOV,ISHARES TR 0-3 MNTH TREASURY,,79134,0.43,2024-05-21,2025-04-04,Add,Dependent=55;Spouse=45,False,,2026-12-04
-K000389,K000389,Rohit Khanna,AFL,AFLAC INCORPORATED CMN,Financials,76137,0.42,2022-05-10,2026-08-10,Reduce,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,SOLV,SOLVENTUM CORPORATION CMN,Health Care,75754,0.42,2024-07-02,2026-05-01,Add,Spouse=75;Dependent=25,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MAR,MARRIOTT INTERNATIONAL INC CMN CLASS A,Consumer Discretionary,74843,0.41,2022-08-23,2026-09-25,Reduce,Dependent=81;Self=19,False,,2026-12-04
-K000389,K000389,Rohit Khanna,HST,Host Hotels & Resorts Inc CMN,Real Estate,72683,0.4,2022-05-10,2025-03-06,Add,Dependent=60;Spouse=40,False,,2026-12-04
+K000389,K000389,Rohit Khanna,AFL,AFLAC INCORPORATED CMN,Financials,76137,0.41,2022-05-10,2026-08-10,Reduce,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,SOLV,SOLVENTUM CORPORATION CMN,Health Care,75754,0.41,2024-07-02,2026-05-01,Add,Spouse=75;Dependent=25,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MAR,MARRIOTT INTERNATIONAL INC CMN CLASS A,Consumer Discretionary,74843,0.4,2022-08-23,2026-09-25,Reduce,Dependent=81;Self=19,False,,2026-12-04
 K000389,K000389,Rohit Khanna,WDC,WESTERN DIGITAL CORPORATION CMN,Technology,71849,0.39,2022-05-10,2026-09-25,Add,Self=82;Spouse=18,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,MRNA,MODERNA INC CMN,Health Care,70756,0.39,2022-05-10,2026-10-13,Add,Spouse=54;Self=27;Dependent=20,False,,2026-12-04
-K000389,K000389,Rohit Khanna,LRCX,LAM RESEARCH CORPORATION CMN,Industrials,70907,0.39,2022-08-23,2026-08-03,Reduce,Dependent=74;Self=26,False,,2026-12-04
-K000389,K000389,Rohit Khanna,DHI,D R HORTON INC CMN,Industrials,70513,0.39,2023-06-29,2026-10-13,Add,Spouse=76;Dependent=13;Self=12,False,,2026-12-04
+K000389,K000389,Rohit Khanna,HST,Host Hotels & Resorts Inc CMN,Real Estate,72683,0.39,2022-05-10,2025-03-06,Add,Dependent=60;Spouse=40,False,,2026-12-04
 K000389,K000389,Rohit Khanna,GENI,GENIUS SPORTS LTD CMN,Communications,71278,0.39,2026-02-05,2026-08-05,Reduce,Spouse=79;Dependent=21,False,,2026-12-04
-K000389,K000389,Rohit Khanna,REGN,REGENERON PHARMACEUTICALS INC CMN,Health Care,69061,0.38,2022-05-10,2025-07-25,Add,Dependent=57;Spouse=26;Self=17,False,,2026-12-04
-K000389,K000389,Rohit Khanna,DASH,DOORDASH INC CMN CLASS A,Industrials,68745,0.38,2022-05-10,2026-10-13,Add,Dependent=83;Spouse=17,False,,2026-12-04
-K000389,K000389,Rohit Khanna,KDP,KEURIG DR PEPPER INC CMN,Consumer Staples,68387,0.38,2022-12-06,2026-10-13,Reduce,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MRNA,MODERNA INC CMN,Health Care,70756,0.38,2022-05-10,2026-10-13,Add,Spouse=54;Self=27;Dependent=20,False,,2026-12-04
+K000389,K000389,Rohit Khanna,LRCX,LAM RESEARCH CORPORATION CMN,Industrials,70907,0.38,2022-08-23,2026-08-03,Reduce,Dependent=74;Self=26,False,,2026-12-04
+K000389,K000389,Rohit Khanna,DHI,D R HORTON INC CMN,Industrials,70513,0.38,2022-11-03,2026-10-13,Add,Spouse=76;Dependent=13;Self=12,False,,2026-12-04
+K000389,K000389,Rohit Khanna,REGN,REGENERON PHARMACEUTICALS INC CMN,Health Care,69061,0.37,2022-05-10,2025-07-25,Add,Dependent=57;Spouse=26;Self=17,False,,2026-12-04
+K000389,K000389,Rohit Khanna,DASH,DOORDASH INC CMN CLASS A,Industrials,68745,0.37,2022-05-10,2026-10-13,Add,Dependent=83;Spouse=17,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TXN,TEXAS INSTRUMENTS INC CMN,Technology,67917,0.37,2022-06-16,2026-10-13,Add,Spouse=47;Self=41;Dependent=12,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,SJM,J. M. SMUCKER COMPANY (THE) CMN,Consumer Staples,67047,0.37,2023-10-31,2025-06-23,Add,Spouse=66;Dependent=34,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CF,"CF INDUSTRIES HOLDINGS, INC. CMN",Materials,65012,0.36,2024-05-28,2025-07-25,Add,Dependent=59;Spouse=41,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ADP,AUTOMATIC DATA PROCESSING INC CMN,Technology,63265,0.35,2022-08-23,2026-05-27,Add,Dependent=81;Spouse=19,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,KDP,KEURIG DR PEPPER INC CMN,Consumer Staples,68387,0.37,2022-12-06,2026-10-13,Reduce,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,SJM,J. M. SMUCKER COMPANY (THE) CMN,Consumer Staples,67047,0.36,2023-10-31,2025-06-23,Add,Spouse=66;Dependent=34,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CF,"CF INDUSTRIES HOLDINGS, INC. CMN",Materials,65012,0.35,2022-11-03,2025-07-25,Add,Dependent=59;Spouse=41,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CRM,SALESFORCE INC CMN,Technology,62266,0.34,2022-05-23,2026-10-13,Add,Spouse=74;Self=17;Dependent=10,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,ADP,AUTOMATIC DATA PROCESSING INC CMN,Technology,63265,0.34,2022-08-23,2026-05-27,Add,Dependent=81;Spouse=19,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,CB,CHUBB LIMITED CMN,Financials,62135,0.34,2023-03-14,2026-09-04,Add,Dependent=86;Spouse=14,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ISRG,INTUITIVE SURGICAL INC CMN,Health Care,60027,0.33,2022-06-16,2026-10-02,Add,Spouse=44;Dependent=30;Self=26,False,,2026-12-04
 K000389,K000389,Rohit Khanna,EMR,EMERSON ELECTRIC CO CMN,Industrials,60780,0.33,2022-08-23,2026-09-25,Add,Dependent=66;Self=20;Spouse=14,False,,2026-12-04
 K000389,K000389,Rohit Khanna,PFE,PFIZER INC CMN,Health Care,60507,0.33,2022-11-02,2026-10-07,Add,Spouse=70;Dependent=30,False,,2026-12-04
-K000389,K000389,Rohit Khanna,EA,ELECTRONIC ARTS CMN,,60179,0.33,2022-12-06,2025-06-26,Add,Spouse=81;Dependent=19,False,,2026-08-04
 K000389,K000389,Rohit Khanna,AMGN,AMGEN INC CMN,Health Care,60716,0.33,2022-12-30,2026-10-07,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MRVL,MARVELL TECHNOLOGY INC COM,Technology,57622,0.32,2022-05-10,2026-10-21,Add,Dependent=55;Spouse=45,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,EA,ELECTRONIC ARTS CMN,,60179,0.33,2023-08-03,2025-06-26,Add,Spouse=81;Dependent=19,False,,2026-08-04
 K000389,K000389,Rohit Khanna,PAYC,"PAYCOM SOFTWARE, INC. CMN",Technology,58750,0.32,2022-05-10,2026-02-24,Add,Dependent=71;Spouse=29,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,ANET,ARISTA NETWORKS INC CMN,Technology,58557,0.32,2022-05-10,2026-08-24,Add,Spouse=46;Self=33;Dependent=21,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,DHR,DANAHER CORPORATION CMN,Technology,58910,0.32,2022-05-23,2026-10-13,Add,Dependent=87;Self=13,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,ISRG,INTUITIVE SURGICAL INC CMN,Health Care,60027,0.32,2022-06-16,2026-10-02,Add,Spouse=44;Dependent=30;Self=26,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LUV,SOUTHWEST AIRLINES CO CMN,Transportation,59147,0.32,2022-06-17,2026-05-27,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ROP,ROPER TECHNOLOGIES INC CMN,Technology,57837,0.32,2022-06-27,2026-06-30,Add,Dependent=80;Spouse=20,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,TRV,"THE TRAVELERS COMPANIES, INC CMN",Financials,58399,0.32,2022-08-23,2026-06-02,Add,Spouse=81;Dependent=19,False,,2026-12-04
-K000389,K000389,Rohit Khanna,LLY,ELI LILLY & CO CMN,Health Care,58146,0.32,2023-02-09,2026-09-04,Add,Spouse=55;Self=27;Dependent=18,False,,2026-12-04
-K000389,K000389,Rohit Khanna,RTX,RTX CORPORATION COM USD1.00,Defense & Aerospace,57795,0.32,2025-04-04,2025-04-04,Add,Dependent=100,True,House Armed Services,2026-12-04
 K000389,K000389,Rohit Khanna,AKAM,"AKAMAI TECHNOLOGIES, INC. CMN",Industrials,56426,0.31,2022-05-10,2025-01-17,Add,Dependent=50;Spouse=50,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ACN,ACCENTURE PLC CMN CLASS A,Industrials,55803,0.31,2022-11-02,2026-10-13,Add,Dependent=70;Spouse=30,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MRVL,MARVELL TECHNOLOGY INC COM,Technology,57622,0.31,2022-05-10,2026-10-21,Add,Dependent=55;Spouse=45,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,ROP,ROPER TECHNOLOGIES INC CMN,Technology,57837,0.31,2022-06-27,2026-06-30,Add,Dependent=80;Spouse=20,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,LLY,ELI LILLY & CO CMN,Health Care,58146,0.31,2022-12-05,2026-09-04,Add,Spouse=55;Self=27;Dependent=18,False,,2026-12-04
+K000389,K000389,Rohit Khanna,RTX,RTX CORPORATION COM USD1.00,Defense & Aerospace,57795,0.31,2025-04-04,2025-04-04,Add,Dependent=100,True,House Armed Services,2026-12-04
+K000389,K000389,Rohit Khanna,ACN,ACCENTURE PLC CMN CLASS A,Industrials,55803,0.3,2022-11-02,2026-10-13,Add,Dependent=70;Spouse=30,False,,2026-12-04
 K000389,K000389,Rohit Khanna,STX,SEAGATE TECHNOLOGY HOLDINGS PLC CMN,Technology,55339,0.3,2024-01-10,2026-02-05,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,MGM,MGM RESORTS INTERNATIONAL CMN,Consumer Discretionary,51906,0.29,2022-05-10,2026-09-25,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,PAYX,"PAYCHEX, INC. CMN",Industrials,52594,0.29,2022-05-23,2026-04-24,Reduce,Dependent=84;Self=16,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LIN,LINDE PLC CMN,Materials,53071,0.29,2022-08-23,2026-09-25,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TT,TRANE TECHNOLOGIES PUBLIC LIMITED CMN,Technology,53014,0.29,2023-06-26,2024-06-20,Add,Dependent=68;Spouse=32,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,GRMN,GARMIN LTD CMN,Defense & Aerospace,53522,0.29,2023-09-06,2026-07-20,Add,Dependent=82;Spouse=18,True,House Armed Services,2026-12-04
 K000389,K000389,Rohit Khanna,CPAY,CORPAY INC CMN,Industrials,52776,0.29,2024-05-28,2026-04-13,Add,Dependent=54;Spouse=46,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MGM,MGM RESORTS INTERNATIONAL CMN,Consumer Discretionary,51906,0.28,2022-05-10,2026-09-25,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,PAYX,"PAYCHEX, INC. CMN",Industrials,52594,0.28,2022-05-23,2026-04-24,Reduce,Dependent=84;Self=16,False,,2026-12-04
 K000389,K000389,Rohit Khanna,JCI,JOHNSON CONTROLS INTERNATIONAL CMN,Industrials,51454,0.28,2022-06-27,2026-07-07,Add,Spouse=39;Dependent=32;Self=29,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LOW,LOWES COMPANIES INC CMN,Consumer Discretionary,51864,0.28,2022-11-02,2026-10-13,Add,Spouse=83;Self=17,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MA,MASTERCARD INCORPORATED CMN CLASS A,Industrials,51785,0.28,2023-03-14,2026-08-03,Add,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MSFT,MICROSOFT CORPORATION CMN,Technology,48611,0.27,2022-05-23,2026-10-28,Reduce,Spouse=80;Self=20,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,HD,THE HOME DEPOT INC CMN,Consumer Discretionary,48751,0.27,2022-05-23,2026-10-13,Add,Dependent=81;Self=19,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MA,MASTERCARD INCORPORATED CMN CLASS A,Industrials,51785,0.28,2022-12-05,2026-08-03,Add,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ETSY,"ETSY, INC. CMN",Industrials,49955,0.27,2022-08-23,2024-09-09,Add,Dependent=56;Spouse=44,False,,2026-12-04
-K000389,K000389,Rohit Khanna,PH,PARKER-HANNIFIN CORP. CMN,Industrials,49450,0.27,2023-02-09,2026-05-15,Reduce,Dependent=71;Self=29,False,,2026-12-04
-K000389,K000389,Rohit Khanna,SPGI,S&P GLOBAL INC CMN,Industrials,49141,0.27,2023-11-03,2026-09-25,Reduce,Dependent=79;Self=20;Spouse=1,False,,2026-12-04
+K000389,K000389,Rohit Khanna,SPGI,S&P GLOBAL INC CMN,Industrials,49141,0.27,2022-11-02,2026-09-25,Reduce,Dependent=79;Self=20;Spouse=1,False,,2026-12-04
+K000389,K000389,Rohit Khanna,PH,PARKER-HANNIFIN CORP. CMN,Industrials,49450,0.27,2022-11-03,2026-05-15,Reduce,Dependent=71;Self=29,False,,2026-12-04
 K000389,K000389,Rohit Khanna,KEY,KEYCORP CMN,Financials,49164,0.27,2024-01-31,2025-01-22,Reduce,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,SOLS,SOLSTICE ADVANCED MATERIALS INC CMN,Materials,48480,0.27,2025-11-25,2025-12-17,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,AAPL,APPLE INC CMN,Technology,46553,0.26,2022-06-10,2026-10-02,Add,Dependent=72;Self=28,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,IT,GARTNER INC CMN,Industrials,46552,0.26,2023-03-06,2026-10-13,Add,Dependent=62;Spouse=38,False,,2026-12-04
-K000389,K000389,Rohit Khanna,TFC,TRUIST FINANCIAL CORPORATION CMN,Financials,46652,0.26,2023-06-26,2025-06-26,Add,Dependent=80;Spouse=20,False,,2026-12-04
-K000389,K000389,Rohit Khanna,DLTR,"DOLLAR TREE STORES, INC. CMN",Consumer Discretionary,46936,0.26,2023-06-26,2024-09-09,Add,Spouse=59;Dependent=41,False,,2026-12-04
-K000389,K000389,Rohit Khanna,NUE,NUCOR CORPORATION CMN,Materials,46718,0.26,2024-07-02,2025-03-12,Add,Dependent=63;Self=37,False,,2026-12-04
-K000389,K000389,Rohit Khanna,NOW,SERVICENOW INC CMN,Technology,44855,0.25,2022-05-23,2026-08-10,Reduce,Dependent=55;Spouse=45,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,MSFT,MICROSOFT CORPORATION CMN,Technology,48611,0.26,2022-05-23,2026-10-28,Reduce,Spouse=80;Self=20,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,HD,THE HOME DEPOT INC CMN,Consumer Discretionary,48751,0.26,2022-05-23,2026-10-13,Add,Dependent=81;Self=19,False,,2026-12-04
+K000389,K000389,Rohit Khanna,SOLS,SOLSTICE ADVANCED MATERIALS INC CMN,Materials,48480,0.26,2025-11-25,2025-12-17,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,AAPL,APPLE INC CMN,Technology,46553,0.25,2022-06-10,2026-10-02,Add,Dependent=72;Self=28,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,INVH,INVITATION HOMES INC CMN,Real Estate,46410,0.25,2022-06-27,2026-09-11,Reduce,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,EPAM,"EPAM SYSTEMS, INC. CMN",Technology,45444,0.25,2022-08-23,2026-05-15,Reduce,Dependent=85;Self=15,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,JBL,JABIL INC CMN,Technology,44666,0.25,2022-11-02,2026-08-03,Reduce,Dependent=63;Self=37,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,BAC,BANK OF AMERICA CORP CMN,Financials,45232,0.25,2023-02-15,2025-06-10,Add,Dependent=81;Spouse=19,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MTD,METTLER-TOLEDO INTL CMN,Technology,45110,0.25,2023-06-26,2025-05-19,Add,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,NUE,NUCOR CORPORATION CMN,Materials,46718,0.25,2022-11-03,2025-03-12,Add,Dependent=63;Self=37,False,,2026-12-04
+K000389,K000389,Rohit Khanna,KKR,KKR & CO. INC. CMN,Financials,46670,0.25,2023-01-11,2026-02-17,Reduce,Spouse=68;Dependent=32,False,,2026-12-04
+K000389,K000389,Rohit Khanna,IT,GARTNER INC CMN,Industrials,46552,0.25,2023-03-06,2026-10-13,Add,Dependent=62;Spouse=38,False,,2026-12-04
+K000389,K000389,Rohit Khanna,TFC,TRUIST FINANCIAL CORPORATION CMN,Financials,46652,0.25,2023-06-26,2025-06-26,Add,Dependent=80;Spouse=20,False,,2026-12-04
+K000389,K000389,Rohit Khanna,DLTR,"DOLLAR TREE STORES, INC. CMN",Consumer Discretionary,46936,0.25,2023-06-26,2024-09-09,Add,Spouse=59;Dependent=41,False,,2026-12-04
 K000389,K000389,Rohit Khanna,PWR,QUANTA SERVICES INC CMN,Industrials,43761,0.24,2022-05-10,2026-09-11,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,NOW,SERVICENOW INC CMN,Technology,44855,0.24,2022-05-23,2026-08-10,Reduce,Dependent=55;Spouse=45,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,JBL,JABIL INC CMN,Technology,44666,0.24,2022-11-02,2026-08-03,Reduce,Dependent=63;Self=37,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,GWW,W.W. GRAINGER INC CMN,Industrials,43536,0.24,2022-11-02,2026-04-13,Add,Dependent=76;Spouse=24,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ICE,INTERCONTINENTAL EXCHANGE INC CMN,Financials,43677,0.24,2022-11-03,2026-07-20,Reduce,Dependent=97;Spouse=3,False,,2026-12-04
+K000389,K000389,Rohit Khanna,BAC,BANK OF AMERICA CORP CMN,Financials,45232,0.24,2023-01-11,2025-06-10,Add,Dependent=81;Spouse=19,False,,2026-12-04
+K000389,K000389,Rohit Khanna,C,CITIGROUP INC. CMN,Financials,44292,0.24,2023-01-11,2025-04-09,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CCI,CROWN CASTLE INTL CORP CMN,Real Estate,44381,0.24,2023-01-11,2025-05-19,Add,Dependent=82;Spouse=18,False,,2026-12-04
 K000389,K000389,Rohit Khanna,BMY,BRISTOL-MYERS SQUIBB COMPANY CMN,Health Care,43850,0.24,2023-02-14,2025-05-19,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ICE,INTERCONTINENTAL EXCHANGE INC CMN,Financials,43677,0.24,2023-03-14,2026-07-20,Reduce,Dependent=97;Spouse=3,False,,2026-12-04
 K000389,K000389,Rohit Khanna,INCY,INCYTE CORPORATION CMN,Industrials,44398,0.24,2023-06-26,2026-10-07,Reduce,Dependent=58;Self=42,False,,2026-12-04
-K000389,K000389,Rohit Khanna,TSCO,TRACTOR SUPPLY COMPANY CMN,Consumer Discretionary,43412,0.24,2023-07-28,2026-09-25,Add,Spouse=65;Dependent=21;Self=14,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MTD,METTLER-TOLEDO INTL CMN,Technology,45110,0.24,2023-06-26,2025-05-19,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,DDOG,DATADOG INC. CMN CLASS A,Technology,41713,0.23,2022-05-10,2026-09-04,Reduce,Spouse=59;Dependent=41,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,HCA,HCA HEALTHCARE INC CMN,Health Care,41977,0.23,2022-06-23,2026-09-04,Add,Spouse=46;Self=29;Dependent=25,False,,2026-12-04
 K000389,K000389,Rohit Khanna,KEYS,KEYSIGHT TECHNOLOGIES INC CMN,Technology,42018,0.23,2022-08-23,2026-08-03,Add,Spouse=42;Self=37;Dependent=21,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,ULTA,ULTA BEAUTY INC CMN,Consumer Discretionary,42687,0.23,2022-08-23,2026-08-03,Add,Dependent=46;Self=30;Spouse=24,False,,2026-12-04
 K000389,K000389,Rohit Khanna,VTRS,VIATRIS INC CMN,Health Care,42214,0.23,2023-03-14,2026-05-27,Reduce,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,NXPI,NXP SEMICONDUCTORS N V CMN,Technology,39254,0.22,2022-05-10,2026-10-13,Add,Spouse=51;Self=25;Dependent=24,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,TDY,TELEDYNE TECHNOLOGIES INCORPORATED CMN,Defense & Aerospace,39424,0.22,2022-05-10,2026-09-25,Reduce,Dependent=100,True,House Armed Services,2026-12-04
-K000389,K000389,Rohit Khanna,PNC,"PNC FINANCIAL SERVICES GROUP, CMN",Financials,39682,0.22,2022-05-23,2026-06-02,Add,Dependent=80;Spouse=20,False,,2026-12-04
+K000389,K000389,Rohit Khanna,TSCO,TRACTOR SUPPLY COMPANY CMN,Consumer Discretionary,43412,0.23,2023-07-28,2026-09-25,Add,Spouse=65;Dependent=21;Self=14,False,,2026-12-04
 K000389,K000389,Rohit Khanna,GILD,GILEAD SCIENCES CMN,Health Care,40614,0.22,2023-11-03,2026-08-10,Reduce,Dependent=74;Spouse=26,False,,2026-12-04
 K000389,K000389,Rohit Khanna,UAL,UNITED AIRLINES HOLDINGS INC CMN,Transportation,40803,0.22,2023-11-03,2026-10-07,Add,Spouse=77;Dependent=23,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WYNN,WYNN RESORTS LIMITED CMN,Consumer Discretionary,39226,0.22,2024-01-10,2026-09-25,Add,Dependent=43;Spouse=40;Self=18,False,,2026-12-04
 K000389,K000389,Rohit Khanna,PKG,PACKAGING CORP OF AMERICA COMMON STOCK,Materials,40939,0.22,2025-01-17,2026-04-13,Add,Dependent=51;Self=26;Spouse=23,False,,2026-12-04
 K000389,K000389,Rohit Khanna,SNDK,SANDISK CORPORATION CMN,Technology,40637,0.22,2026-01-23,2026-09-04,Add,Spouse=66;Dependent=34,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,NXPI,NXP SEMICONDUCTORS N V CMN,Technology,39254,0.21,2022-05-10,2026-10-13,Add,Spouse=51;Self=25;Dependent=24,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,TDY,TELEDYNE TECHNOLOGIES INCORPORATED CMN,Defense & Aerospace,39424,0.21,2022-05-10,2026-09-25,Reduce,Dependent=100,True,House Armed Services,2026-12-04
+K000389,K000389,Rohit Khanna,PNC,"PNC FINANCIAL SERVICES GROUP, CMN",Financials,39682,0.21,2022-05-23,2026-06-02,Add,Dependent=80;Spouse=20,False,,2026-12-04
 K000389,K000389,Rohit Khanna,KR,KROGER COMPANY CMN,Consumer Staples,38625,0.21,2022-08-23,2026-10-07,Add,Spouse=75;Dependent=25,False,,2026-12-04
-K000389,K000389,Rohit Khanna,IRM,IRON MOUNTAIN INCORPORATED CMN,Real Estate,37837,0.21,2022-11-02,2026-01-23,Add,Spouse=76;Dependent=24,False,,2026-12-04
-K000389,K000389,Rohit Khanna,SHW,SHERWIN WILLIAMS CO CMN,Consumer Discretionary,37849,0.21,2023-03-14,2026-09-25,Add,Spouse=74;Dependent=26,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CCI,CROWN CASTLE INTL CORP CMN,Real Estate,38825,0.21,2023-06-26,2025-05-19,Add,Dependent=80;Spouse=20,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CMN,Industrials,39175,0.21,2023-01-02,2025-02-19,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ROK,ROCKWELL AUTOMATION INC CMN,Technology,37940,0.21,2023-06-29,2026-06-05,Reduce,Dependent=47;Self=32;Spouse=21,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,BRO,"BROWN & BROWN, INC. CMN",Financials,37496,0.21,2023-09-28,2026-06-30,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WYNN,WYNN RESORTS LIMITED CMN,Consumer Discretionary,39226,0.21,2024-01-10,2026-09-25,Add,Dependent=43;Spouse=40;Self=18,False,,2026-12-04
+K000389,K000389,Rohit Khanna,IRM,IRON MOUNTAIN INCORPORATED CMN,Real Estate,37837,0.2,2022-11-02,2026-01-23,Add,Spouse=76;Dependent=24,False,,2026-12-04
 K000389,K000389,Rohit Khanna,MCO,MOODY'S CORPORATION CMN,Industrials,37226,0.2,2022-11-02,2026-06-30,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CNC,CENTENE CORPORATION CMN,Health Care,35812,0.2,2022-12-30,2026-09-04,Reduce,Dependent=75;Self=25,False,,2026-12-04
-K000389,K000389,Rohit Khanna,VTR,"VENTAS, INC. CMN",Real Estate,36148,0.2,2023-03-14,2026-01-29,Add,Spouse=72;Dependent=28,False,,2026-12-04
+K000389,K000389,Rohit Khanna,VTR,"VENTAS, INC. CMN",Real Estate,36148,0.2,2022-11-03,2026-01-29,Add,Spouse=72;Dependent=28,False,,2026-12-04
+K000389,K000389,Rohit Khanna,BRO,"BROWN & BROWN, INC. CMN",Financials,37496,0.2,2022-11-03,2026-06-30,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,SHW,SHERWIN WILLIAMS CO CMN,Consumer Discretionary,37849,0.2,2023-03-14,2026-09-25,Add,Spouse=74;Dependent=26,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LW,LAMB WESTON HOLDINGS INC CMN,Consumer Staples,36652,0.2,2023-06-26,2026-03-23,Add,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TMUS,"T-MOBILE US, INC. CMN",Communications,36916,0.2,2023-06-26,2025-05-19,Add,Dependent=71;Spouse=29,False,,2026-12-04
 K000389,K000389,Rohit Khanna,K,Kellogg Company Cmn,,36189,0.2,2023-06-26,2023-08-29,Add,Dependent=68;Spouse=32,False,,2025-12-10
@@ -1805,37 +1825,38 @@ K000389,K000389,Rohit Khanna,PSX,PHILLIPS 66 CMN,Energy,36118,0.2,2024-06-20,202
 K000389,K000389,Rohit Khanna,LYB,LYONDELLBASELL INDUSTRIES N.V. CMN CLASS A,Materials,35339,0.19,2022-05-10,2026-05-15,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CVS,CVS HEALTH CORP CMN,Consumer Staples,35481,0.19,2022-05-10,2026-10-13,Add,Dependent=46;Self=32;Spouse=22,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TMO,THERMO FISHER SCIENTIFIC INC CMN,Technology,34761,0.19,2022-05-23,2026-10-13,Reduce,Spouse=68;Self=32,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,SWK,STANLEY BLACK & DECKER INC CMN,Industrials,34987,0.19,2022-08-23,2026-10-13,Reduce,Spouse=69;Self=31,False,,2026-12-04
-K000389,K000389,Rohit Khanna,DE,DEERE & COMPANY CMN,Industrials,35282,0.19,2022-08-23,2026-02-17,Reduce,Spouse=70;Dependent=30,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TRU,TRANSUNION CMN,Industrials,34998,0.19,2022-11-02,2023-11-03,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,PHM,PULTEGROUP INC. CMN,Industrials,35299,0.19,2024-05-29,2026-09-11,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,DE,DEERE & COMPANY CMN,Industrials,35282,0.19,2022-11-02,2026-02-17,Reduce,Spouse=70;Dependent=30,False,,2026-12-04
+K000389,K000389,Rohit Khanna,PHM,PULTEGROUP INC. CMN,Industrials,35299,0.19,2022-11-03,2026-09-11,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CNC,CENTENE CORPORATION CMN,Health Care,35812,0.19,2022-12-30,2026-09-04,Reduce,Dependent=75;Self=25,False,,2026-12-04
+K000389,K000389,Rohit Khanna,VRTX,VERTEX PHARMACEUTICALS INCORPORATED CMN,Health Care,34216,0.19,2023-01-11,2025-05-19,Add,Dependent=73;Spouse=27,False,,2026-12-04
+K000389,K000389,Rohit Khanna,SWK,STANLEY BLACK & DECKER INC CMN,Industrials,34987,0.19,2024-04-23,2026-10-13,Reduce,Spouse=69;Self=31,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LITE,LUMENTUM HOLDINGS INC CMN,Technology,35269,0.19,2026-03-30,2026-10-28,Add,Dependent=83;Spouse=17,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,TGT,TARGET CORPORATION CMN,Consumer Discretionary,31959,0.18,2022-05-10,2026-09-04,Reduce,Dependent=51;Self=44;Spouse=5,False,,2026-12-04
-K000389,K000389,Rohit Khanna,BALL,BALL CORPORATION CMN,Industrials,32140,0.18,2022-05-10,2026-05-30,Add,Dependent=69;Spouse=31,False,,2026-12-04
 K000389,K000389,Rohit Khanna,SWKS,SKYWORKS SOLUTIONS INC. CMN,Technology,33036,0.18,2022-05-10,2026-07-07,Add,Spouse=36;Dependent=33;Self=31,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,ADBE,ADOBE INC CMN,Technology,32898,0.18,2022-05-23,2026-10-13,Add,Spouse=66;Dependent=22;Self=11,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,HLT,HILTON WORLDWIDE HOLDINGS INC CMN,Consumer Discretionary,33089,0.18,2022-08-23,2026-09-04,Reduce,Dependent=61;Self=39,False,,2026-12-04
 K000389,K000389,Rohit Khanna,AZO,AUTOZONE INC. CMN,Consumer Discretionary,33045,0.18,2022-08-23,2026-09-25,Add,Spouse=52;Dependent=26;Self=21,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TSN,TYSON FOODS INC CL-A CMN CLASS A,Consumer Staples,33343,0.18,2022-08-23,2025-01-17,Add,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WELL,WELLTOWER INC CMN,Real Estate,32499,0.18,2022-08-23,2026-09-04,Reduce,Spouse=65;Dependent=35,False,,2026-12-04
 K000389,K000389,Rohit Khanna,UNP,UNION PACIFIC CORP. CMN,Transportation,33352,0.18,2022-11-02,2025-07-25,Add,Dependent=66;Spouse=34,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WELL,WELLTOWER INC CMN,Real Estate,32499,0.18,2022-11-03,2026-09-04,Reduce,Spouse=65;Dependent=35,False,,2026-12-04
 K000389,K000389,Rohit Khanna,AMAT,APPLIED MATERIALS INC CMN,Technology,33186,0.18,2025-01-17,2025-05-19,Add,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,TGT,TARGET CORPORATION CMN,Consumer Discretionary,31959,0.17,2022-05-10,2026-09-04,Reduce,Dependent=51;Self=44;Spouse=5,False,,2026-12-04
 K000389,K000389,Rohit Khanna,IEX,IDEX CORPORATION COMMON STOCK,Industrials,31745,0.17,2022-05-10,2026-03-10,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,BALL,BALL CORPORATION CMN,Industrials,32140,0.17,2022-05-10,2026-05-30,Add,Dependent=69;Spouse=31,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TEL,TE CONNECTIVITY CORPORATION CMN,Industrials,31820,0.17,2022-06-27,2026-09-04,Add,Dependent=74;Spouse=26,False,,2026-12-04
-K000389,K000389,Rohit Khanna,LEA,LEAR CORPORATION CMN,Consumer Discretionary,31397,0.17,2023-02-16,2024-10-23,Add,Spouse=79;Dependent=21,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ABNB,"AIRBNB, INC. CMN CLASS A",Industrials,31247,0.17,2022-11-03,2026-05-15,Add,Self=65;Spouse=35,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MSCI,MSCI Inc CMN,Industrials,30943,0.17,2022-11-03,2026-07-07,Reduce,Spouse=60;Self=40,False,,2026-12-04
+K000389,K000389,Rohit Khanna,LEA,LEAR CORPORATION CMN,Consumer Discretionary,31397,0.17,2022-11-03,2024-10-23,Add,Spouse=79;Dependent=21,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TRMB,TRIMBLE INC CMN,Technology,31364,0.17,2023-03-24,2026-07-20,Add,Spouse=54;Dependent=26;Self=21,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,ROST,ROSS STORES INC CMN,Consumer Discretionary,31852,0.17,2023-08-03,2026-09-04,Reduce,Dependent=99;Spouse=1,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CHRW,C H ROBINSON WORLDWIDE INC. CMN,Transportation,30244,0.17,2023-10-02,2026-09-04,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ABNB,"AIRBNB, INC. CMN CLASS A",Industrials,31247,0.17,2023-10-02,2026-05-15,Add,Self=65;Spouse=35,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MSCI,MSCI Inc CMN,Industrials,30943,0.17,2023-10-10,2026-07-07,Reduce,Spouse=60;Self=40,False,,2026-12-04
-K000389,K000389,Rohit Khanna,KKR,KKR & CO. INC. CMN,Financials,31697,0.17,2023-10-20,2026-02-17,Reduce,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,SNOW,SNOWFLAKE INC. CMN CLASS A,Technology,30151,0.17,2024-10-22,2026-06-16,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,MDLZ,MONDELEZ INTERNATIONAL INC CMN,Consumer Staples,29086,0.16,2022-05-10,2026-03-30,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MDT,MEDTRONIC PUBLIC LIMITED COMPANY CMN,Health Care,29047,0.16,2022-06-10,2025-01-17,Add,Spouse=64;Dependent=36,False,,2026-12-04
 K000389,K000389,Rohit Khanna,PPG,PPG INDUSTRIES INC. CMN,Materials,29300,0.16,2022-11-02,2026-09-25,Add,Spouse=66;Dependent=34,False,,2026-12-04
+K000389,K000389,Rohit Khanna,SNOW,SNOWFLAKE INC. CMN CLASS A,Technology,30151,0.16,2022-11-03,2026-06-16,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,HSIC,HENRY SCHEIN INC COMMON STOCK,Industrials,29542,0.16,2022-12-06,2026-05-15,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,GLW,CORNING INCORPORATED CMN,Materials,28270,0.16,2023-02-09,2025-01-27,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,FAST,FASTENAL COMPANY CMN,Consumer Discretionary,29746,0.16,2023-03-14,2026-09-04,Add,Dependent=70;Spouse=30,False,,2026-12-04
 K000389,K000389,Rohit Khanna,HIW,HIGHWOODS PROPERTIES INC CMN,Real Estate,29928,0.16,2023-03-24,2023-11-03,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CHRW,C H ROBINSON WORLDWIDE INC. CMN,Transportation,30244,0.16,2023-10-02,2026-09-04,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,HPQ,HP INC. CMN,Technology,28803,0.16,2024-04-26,2025-05-19,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,HON,HONEYWELL INTERNATIONAL INC CMN,Defense & Aerospace,29191,0.16,2024-06-20,2026-09-25,Add,Dependent=70;Spouse=30,True,House Armed Services,2026-12-04
 K000389,K000389,Rohit Khanna,FE,FirstEnergy Corp CMN,Utilities,29668,0.16,2024-06-20,2025-01-16,Add,Dependent=67;Spouse=33,False,,2026-12-04
@@ -1845,10 +1866,10 @@ K000389,K000389,Rohit Khanna,SCCO,SOUTHERN COPPER CORPORATION CMN,Materials,2709
 K000389,K000389,Rohit Khanna,BBY,BEST BUY CO INC CMN,Consumer Discretionary,27506,0.15,2022-05-10,2026-05-15,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,UI,UBIQUITI INC CMN,Technology,27576,0.15,2022-05-10,2022-05-10,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,SNPS,SYNOPSYS INC. CMN,Technology,27154,0.15,2022-11-02,2026-10-13,Add,Spouse=76;Dependent=24,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,LYV,LIVE NATION ENTERTAINMENT INC CMN,Communications,26744,0.15,2022-12-06,2026-05-27,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,AIG,"AMERICAN INTL GROUP, INC. CMN",Financials,27018,0.15,2023-02-15,2024-11-12,Add,Dependent=67;Spouse=33,False,,2026-12-04
+K000389,K000389,Rohit Khanna,AIG,"AMERICAN INTL GROUP, INC. CMN",Financials,27018,0.15,2023-01-11,2024-11-12,Add,Dependent=67;Spouse=33,False,,2026-12-04
+K000389,K000389,Rohit Khanna,USB,U.S. BANCORP CMN,Financials,27863,0.15,2023-01-11,2023-06-26,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,GLW,CORNING INCORPORATED CMN,Materials,28270,0.15,2023-02-09,2025-01-27,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,OGN,ORGANON & CO CMN,Health Care,27288,0.15,2023-03-14,2023-12-04,Add,Dependent=62;Spouse=38,False,,2026-12-04
-K000389,K000389,Rohit Khanna,HOLX,HOLOGIC INCORPORATED CMN,,26678,0.15,2023-06-26,2025-06-26,Add,Spouse=72;Dependent=28,False,,2026-04-06
 K000389,K000389,Rohit Khanna,CEG,CONSTELLATION ENERGY CORP CMN,Utilities,27365,0.15,2024-08-02,2026-07-20,Add,Dependent=71;Spouse=29,False,,2026-12-04
 K000389,K000389,Rohit Khanna,HOOD,ROBINHOOD MARKETS INC CMN CLASS A,Financials,27754,0.15,2025-09-29,2026-10-07,Add,Dependent=66;Spouse=34,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CSGP,COSTAR GROUP INC CMN,Industrials,25852,0.14,2022-05-10,2026-10-13,Reduce,Spouse=74;Self=26,False,,2026-12-04
@@ -1856,58 +1877,57 @@ K000389,K000389,Rohit Khanna,GNRC,GENERAC HOLDINGS INC. CMN,Industrials,25504,0.
 K000389,K000389,Rohit Khanna,BBWI,"BATH & BODY WORKS, INC. CMN",Consumer Discretionary,26219,0.14,2022-05-10,2024-09-09,Add,Dependent=53;Spouse=47,False,,2026-12-04
 K000389,K000389,Rohit Khanna,GM,GENERAL MOTORS COMPANY CMN,Consumer Discretionary,25208,0.14,2022-05-23,2026-04-13,Add,Self=65;Spouse=35,False,,2026-12-04
 K000389,K000389,Rohit Khanna,EFX,EQUIFAX INC. CMN,Industrials,26361,0.14,2022-05-23,2026-09-25,Reduce,Dependent=52;Self=48,False,,2026-12-04
-K000389,K000389,Rohit Khanna,EXEL,"EXELIXIS, INC. CMN",Health Care,24610,0.14,2022-12-06,2024-01-10,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,EL,ESTEE LAUDER COS INC CL-A CMN,Consumer Staples,25216,0.14,2022-12-06,2024-11-15,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,UDR,UDR INC CMN,Real Estate,24910,0.14,2022-12-06,2025-05-19,Add,Dependent=66;Spouse=34,False,,2026-12-04
+K000389,K000389,Rohit Khanna,LYV,LIVE NATION ENTERTAINMENT INC CMN,Communications,26744,0.14,2022-12-06,2026-05-27,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,DVA,DAVITA INC CMN,Health Care,25746,0.14,2023-03-24,2026-01-29,Add,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,HOLX,HOLOGIC INCORPORATED CMN,,26678,0.14,2023-06-26,2025-06-26,Add,Spouse=72;Dependent=28,False,,2026-04-06
 K000389,K000389,Rohit Khanna,RVTY,REVVITY INC CMN,Technology,24969,0.14,2023-06-26,2026-10-13,Reduce,Spouse=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,EL,ESTEE LAUDER COS INC CL-A CMN,Consumer Staples,25216,0.14,2023-06-26,2024-11-15,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TROW,"T. ROWE PRICE GROUP, INC. CMN",Financials,25828,0.14,2023-06-26,2025-05-19,Add,Spouse=64;Dependent=36,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CCL,CARNIVAL CORPORATION CMN,Transportation,24766,0.14,2024-04-23,2026-10-13,Add,Self=65;Dependent=35,False,,2026-12-04
 K000389,K000389,Rohit Khanna,XOM,EXXON MOBIL CORP COM,Energy,26253,0.14,2024-06-20,2025-04-04,Add,Dependent=50;Spouse=50,False,,2026-12-04
 K000389,K000389,Rohit Khanna,VYX,NCR VOYIX CORP CMN,Technology,25287,0.14,2024-09-27,2025-06-10,Add,Spouse=100,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,EW,EDWARDS LIFESCIENCES CORPORATION CMN,Health Care,22831,0.13,2022-05-23,2026-08-03,Reduce,Self=55;Dependent=45,False,,2026-12-04
 K000389,K000389,Rohit Khanna,NDAQ,NASDAQ INC. CMN,Financials,24084,0.13,2022-05-23,2026-04-24,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ETN,EATON CORP PLC CMN,Industrials,23351,0.13,2022-05-23,2026-10-13,Add,Self=41;Dependent=32;Spouse=27,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CDNS,CADENCE DESIGN SYSTEMS INC CMN,Technology,23404,0.13,2022-08-23,2026-10-13,Add,Dependent=64;Self=36,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,APTV,APTIV PLC CMN,Consumer Discretionary,23914,0.13,2022-11-02,2026-10-13,Add,Dependent=79;Self=21,False,,2026-12-04
-K000389,K000389,Rohit Khanna,EQR,EQUITY RESIDENTIAL CMN,,24131,0.13,2022-12-06,2025-06-23,Add,Dependent=100,False,,2026-08-17
-K000389,K000389,Rohit Khanna,NEM,NEWMONT CORP CMN,Materials,22985,0.13,2022-12-06,2023-06-26,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,KRC,KILROY REALTY CORPORATION COMMON STOCK,Real Estate,23066,0.13,2023-03-24,2023-06-26,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CCL,CARNIVAL CORPORATION CMN,Transportation,24766,0.13,2022-11-03,2026-10-13,Add,Self=65;Dependent=35,False,,2026-12-04
+K000389,K000389,Rohit Khanna,EXEL,"EXELIXIS, INC. CMN",Health Care,24610,0.13,2022-12-06,2024-01-10,Buy,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,UDR,UDR INC CMN,Real Estate,24910,0.13,2023-08-03,2025-05-19,Add,Dependent=66;Spouse=34,False,,2026-12-04
 K000389,K000389,Rohit Khanna,VLTO,VERALTO CORPORATION CMN,Technology,23279,0.13,2023-10-31,2026-06-16,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,MODG,TOPGOLF CALLAWAY BRANDS CORP CMN,,23216,0.13,2024-02-09,2025-06-26,Add,Spouse=100,False,,2026-01-15
+K000389,K000389,Rohit Khanna,EQR,EQUITY RESIDENTIAL CMN,,24131,0.13,2024-05-29,2025-06-23,Add,Dependent=100,False,,2026-08-17
 K000389,K000389,Rohit Khanna,RL,RALPH LAUREN CORP CMN CLASS A,Consumer Discretionary,24512,0.13,2024-08-02,2026-09-04,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON CMN,Transportation,24510,0.13,2024-11-15,2026-01-29,Add,Dependent=58;Spouse=42,False,,2026-12-04
 K000389,K000389,Rohit Khanna,IBKR,"INTERACTIVE BROKERS GROUP, INC CMN CLASS A",Financials,23305,0.13,2026-01-23,2026-05-27,Add,Spouse=67;Dependent=33,False,,2026-12-04
 K000389,K000389,Rohit Khanna,AJG,ARTHUR J GALLAGHER & CO CMN,Financials,21533,0.12,2022-05-10,2026-06-30,Add,Dependent=53;Spouse=47,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ZBRA,ZEBRA TECHNOLOGIES INC CMN CLASS A,Industrials,21221,0.12,2022-05-10,2026-06-16,Reduce,Dependent=55;Self=45,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TTWO,TAKE TWO INTERACTIVE SOFTWARE INC,Technology,22708,0.12,2022-05-10,2026-08-10,Reduce,Self=58;Spouse=42,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,EW,EDWARDS LIFESCIENCES CORPORATION CMN,Health Care,22831,0.12,2022-05-23,2026-08-03,Reduce,Self=55;Dependent=45,False,,2026-12-04
 K000389,K000389,Rohit Khanna,FDX,FEDEX CORPORATION CMN,Transportation,21977,0.12,2022-11-02,2026-09-25,Reduce,Self=62;Dependent=38,False,,2026-12-04
-K000389,K000389,Rohit Khanna,C,CITIGROUP INC. CMN,Financials,22493,0.12,2022-12-06,2025-04-09,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WBD,WARNER BROS DISCOVERY INC CMN,,21020,0.12,2022-12-06,2024-09-09,Reduce,Dependent=100,False,,2026-10-05
+K000389,K000389,Rohit Khanna,KRC,KILROY REALTY CORPORATION COMMON STOCK,Real Estate,23066,0.12,2022-11-03,2023-06-26,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WDAY,WORKDAY INC CMN CLASS A,Technology,22744,0.12,2022-11-03,2026-07-07,Add,Dependent=75;Self=25,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,GOOG,ALPHABET INC. CMN CLASS C,Technology,22784,0.12,2022-12-05,2025-01-02,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,DEI,"DOUGLAS EMMETT, INC. CMN",Real Estate,21596,0.12,2023-03-14,2023-10-10,Add,Spouse=64;Dependent=36,False,,2026-12-04
+K000389,K000389,Rohit Khanna,NEM,NEWMONT CORP CMN,Materials,22985,0.12,2023-06-26,2023-06-26,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,FFIV,F5 INC CMN,Technology,21938,0.12,2023-06-26,2023-06-26,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,PHIN,PHINIA INC. CMN,Consumer Discretionary,22594,0.12,2023-07-28,2023-07-28,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,AMP,"AMERIPRISE FINANCIAL, INC. CMN",Financials,22056,0.12,2023-07-28,2026-06-30,Reduce,Spouse=62;Self=38,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WDAY,WORKDAY INC CMN CLASS A,Technology,22744,0.12,2025-01-22,2026-07-07,Add,Dependent=75;Self=25,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,ERIE,ERIE INDEMNITY COMPANY CL A CMN CLASS A,Financials,22016,0.12,2025-07-25,2026-03-23,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CART,MAPLEBEAR INC. CMN,Industrials,21983,0.12,2026-02-13,2026-10-21,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CME,CME GROUP INC CMN CLASS A,Financials,20122,0.11,2022-05-05,2026-08-03,Add,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ZBRA,ZEBRA TECHNOLOGIES INC CMN CLASS A,Industrials,21221,0.11,2022-05-10,2026-06-16,Reduce,Dependent=55;Self=45,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CZR,CAESARS ENTERTAINMENT INC CMN,Consumer Discretionary,19661,0.11,2022-05-10,2025-11-03,Reduce,Spouse=69;Self=31,False,,2026-12-04
 K000389,K000389,Rohit Khanna,NSC,NORFOLK SOUTHERN CORPORATION CMN,Transportation,19873,0.11,2022-05-23,2026-10-07,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,MTCH,"MATCH GROUP, INC. CMN",Technology,19616,0.11,2022-06-27,2023-11-03,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,EBAY,EBAY INC CMN,Industrials,20857,0.11,2022-08-23,2026-09-04,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,IFF,International Flavors & Fragrances CMN,Materials,20674,0.11,2022-08-23,2025-09-29,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,POOL,POOL CORP CMN,Industrials,20000,0.11,2022-11-02,2026-09-04,Reduce,Dependent=75;Self=25,False,,2026-12-04
-K000389,K000389,Rohit Khanna,VMC,VULCAN MATERIALS CO CMN,Materials,19173,0.11,2022-11-03,2026-10-13,Add,Dependent=50;Spouse=50,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MCK,MCKESSON CORPORATION CMN,Health Care,19822,0.11,2022-12-06,2026-09-04,Add,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,FCX,FREEPORT MCMORAN INC CMN,Materials,20051,0.11,2022-12-30,2026-10-13,Add,Dependent=66;Spouse=34,False,,2026-12-04
-K000389,K000389,Rohit Khanna,PG,THE PROCTER & GAMBLE COMPANY CMN,Consumer Staples,19436,0.11,2023-02-09,2026-09-25,Add,Dependent=50;Spouse=50,False,,2026-12-04
-K000389,K000389,Rohit Khanna,EWBC,EAST WEST BANCORP INC CMN,Financials,19306,0.11,2023-03-14,2023-03-24,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,PG,THE PROCTER & GAMBLE COMPANY CMN,Consumer Staples,19436,0.11,2022-11-02,2026-09-25,Add,Dependent=50;Spouse=50,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MCK,MCKESSON CORPORATION CMN,Health Care,19822,0.11,2022-11-03,2026-09-04,Add,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,FCX,FREEPORT MCMORAN INC CMN,Materials,20051,0.11,2022-11-03,2026-10-13,Add,Dependent=66;Spouse=34,False,,2026-12-04
+K000389,K000389,Rohit Khanna,F,FORD MOTOR COMPANY CMN,Consumer Discretionary,19867,0.11,2023-01-20,2024-05-29,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WBD,WARNER BROS DISCOVERY INC CMN,,21020,0.11,2023-06-26,2024-09-09,Reduce,Dependent=100,False,,2026-10-05
 K000389,K000389,Rohit Khanna,A,AGILENT TECHNOLOGIES INC CMN,Technology,19555,0.11,2023-06-29,2026-10-13,Add,Dependent=100,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,QCOM,QUALCOMM INC CMN,Technology,19314,0.11,2023-10-02,2026-02-17,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,CPB,THE CAMPBELL'S COMPANY CMN,Consumer Staples,20276,0.11,2023-12-04,2026-01-06,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,VRTX,VERTEX PHARMACEUTICALS INCORPORATED CMN,Health Care,19232,0.11,2024-09-09,2025-05-19,Add,Dependent=52;Spouse=48,False,,2026-12-04
 K000389,K000389,Rohit Khanna,EG,EVEREST GROUP LTD CMN,Financials,19992,0.11,2024-11-15,2026-06-02,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,IFF,International Flavors & Fragrances CMN,Materials,20674,0.11,2025-05-19,2025-09-29,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,IOT,SAMSARA INC. CMN CLASS A,Technology,20835,0.11,2025-10-17,2026-05-21,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,BWXT,BWX TECHNOLOGIES INC CMN,Industrials,20373,0.11,2026-03-19,2026-03-19,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,RJF,"RAYMOND JAMES FINANCIAL, INC. CMN",Financials,17944,0.1,2022-05-10,2026-06-30,Add,Self=52;Spouse=48,False,,2026-12-04
@@ -1915,29 +1935,28 @@ K000389,K000389,Rohit Khanna,CTVA,"CORTEVA, INC. CMN",Consumer Staples,18891,0.1
 K000389,K000389,Rohit Khanna,PEN,PENUMBRA INC CMN,Health Care,18353,0.1,2022-05-10,2022-06-27,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,IR,INGERSOLL RAND INC CMN,Industrials,18369,0.1,2022-05-10,2026-10-13,Add,Spouse=53;Self=47,False,,2026-12-04
 K000389,K000389,Rohit Khanna,NYT,NEW YORK TIMES CO A CMN CLASS A,Communications,18516,0.1,2022-05-10,2022-05-10,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MDT,MEDTRONIC PUBLIC LIMITED COMPANY CMN,Health Care,18730,0.1,2022-06-10,2025-01-17,Add,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS CORP CLASS A,Technology,18943,0.1,2022-06-17,2026-09-25,Add,Spouse=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,FISV,FISERV INC CMN,Industrials,18557,0.1,2022-11-02,2026-10-13,Add,Spouse=50;Dependent=50,False,,2026-12-04
+K000389,K000389,Rohit Khanna,COO,COOPER COMPANIES INC (NEW) CMN,Health Care,18714,0.1,2022-11-03,2023-10-31,Add,Spouse=67;Dependent=33,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ZTS,ZOETIS INC CMN CLASS A,Health Care,18010,0.1,2022-12-06,2026-10-13,Add,Spouse=51;Dependent=49,False,,2026-12-04
 K000389,K000389,Rohit Khanna,KMB,KIMBERLY CLARK CORPORATION CMN,Materials,18668,0.1,2022-12-06,2026-10-07,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MCD,MC DONALDS CORP CMN,Consumer Discretionary,18497,0.1,2023-01-11,2026-10-13,Reduce,Spouse=52;Self=48,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ECL,ECOLAB INC. CMN,Consumer Staples,18070,0.1,2023-03-14,2026-09-25,Add,Dependent=50;Spouse=50,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MCD,MC DONALDS CORP CMN,Consumer Discretionary,18497,0.1,2023-03-24,2026-10-13,Reduce,Spouse=52;Self=48,False,,2026-12-04
+K000389,K000389,Rohit Khanna,EWBC,EAST WEST BANCORP INC CMN,Financials,19306,0.1,2023-03-14,2023-03-24,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,URI,UNITED RENTALS INC CMN,Industrials,18520,0.1,2023-08-03,2026-10-07,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,COO,COOPER COMPANIES INC (NEW) CMN,Health Care,18714,0.1,2023-10-02,2023-10-31,Add,Spouse=67;Dependent=33,False,,2026-12-04
+K000389,K000389,Rohit Khanna,QCOM,QUALCOMM INC CMN,Technology,19314,0.1,2023-10-02,2026-02-17,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,VMC,VULCAN MATERIALS CO CMN,Materials,19173,0.1,2023-11-03,2026-10-13,Add,Dependent=50;Spouse=50,False,,2026-12-04
 K000389,K000389,Rohit Khanna,PM,Philip Morris Intl Inc CMN,Consumer Staples,17659,0.1,2023-12-04,2024-04-26,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ES,EVERSOURCE ENERGY CMN,Utilities,18635,0.1,2024-08-02,2026-09-25,Add,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MCHP,MICROCHIP TECHNOLOGY INCORPORATED CMN,Technology,17366,0.1,2024-08-05,2025-03-12,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,HUBB,HUBBELL INCORPORATED CMN,Technology,18538,0.1,2024-11-12,2026-09-04,Add,Self=58;Spouse=42,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,DLR,"DIGITAL REALTY TRUST, INC. CMN",Real Estate,17680,0.1,2025-03-12,2025-05-19,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,BE,BLOOM ENERGY CORP CMN CLASS A,Industrials,18436,0.1,2026-09-25,2026-10-13,Add,Spouse=65;Dependent=35,False,,2026-12-04
-K000389,K000389,Rohit Khanna,NTAP,"NETAPP, INC. CMN",Technology,15550,0.09,2022-05-23,2026-05-27,Reduce,Self=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,SYK,STRYKER CORPORATION CMN,Health Care,16035,0.09,2022-05-23,2026-10-13,Add,Dependent=56;Self=44,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ABT,ABBOTT LABORATORIES CMN,Health Care,16988,0.09,2022-06-16,2026-10-07,Add,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,MOS,MOSAIC COMPANY (THE) CMN,Materials,16049,0.09,2022-08-23,2026-07-20,Add,Dependent=51;Spouse=49,False,,2026-12-04
-K000389,K000389,Rohit Khanna,PCAR,PACCAR INC CMN,Consumer Discretionary,16845,0.09,2022-11-02,2026-10-13,Reduce,Self=51;Spouse=49,False,,2026-12-04
 K000389,K000389,Rohit Khanna,GPC,GENUINE PARTS CO CMN,Industrials,16330,0.09,2022-11-02,2026-09-11,Add,Self=54;Dependent=46,False,,2026-12-04
-K000389,K000389,Rohit Khanna,USB,U.S. BANCORP CMN,Financials,16436,0.09,2022-12-06,2023-06-26,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ADSK,Autodesk Inc CMN,Technology,16561,0.09,2022-12-06,2026-07-07,Reduce,Self=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,PCAR,PACCAR INC CMN,Consumer Discretionary,16845,0.09,2022-11-02,2026-10-13,Reduce,Self=51;Spouse=49,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ADSK,Autodesk Inc CMN,Technology,16561,0.09,2022-11-03,2026-07-07,Reduce,Self=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,GE,GE AEROSPACE COM NEW,Industrials,16285,0.09,2023-02-10,2025-04-04,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,INTU,INTUIT INC CMN,Technology,16152,0.09,2023-03-14,2026-09-25,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,VICI,VICI PROPERTIES INC CMN,Real Estate,16504,0.09,2023-03-24,2026-09-25,Add,Spouse=51;Dependent=49,False,,2026-12-04
@@ -1948,103 +1967,103 @@ K000389,K000389,Rohit Khanna,CARR,CARRIER GLOBAL CORPORATION CMN,Industrials,162
 K000389,K000389,Rohit Khanna,BSX,BOSTON SCIENTIFIC CORP COMMON STOCK,Health Care,16206,0.09,2023-10-17,2026-10-13,Add,Dependent=51;Spouse=49,False,,2026-12-04
 K000389,K000389,Rohit Khanna,DOCU,"DOCUSIGN, INC. CMN",Technology,17189,0.09,2023-11-03,2023-11-03,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,JPM,JPMORGAN CHASE & CO CMN,Financials,16490,0.09,2024-04-26,2026-02-17,Reduce,Dependent=75;Spouse=25,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CDW,CDW CORPORATION CMN,Consumer Discretionary,15559,0.09,2024-05-29,2025-04-09,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LII,LENNOX INTERNATIONAL INC CMN,Industrials,15982,0.09,2024-06-20,2026-10-13,Add,Dependent=53;Spouse=47,False,,2026-12-04
 K000389,K000389,Rohit Khanna,KLAC,KLA CORP CMN,Technology,16871,0.09,2024-08-05,2024-08-05,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,MCHP,MICROCHIP TECHNOLOGY INCORPORATED CMN,Technology,17366,0.09,2024-08-05,2025-03-12,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,BXP,BXP INC COMMON STOCK,Real Estate,16176,0.09,2025-03-12,2025-05-19,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,NTAP,"NETAPP, INC. CMN",Technology,15550,0.08,2022-05-23,2026-05-27,Reduce,Self=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,T,AT&T INC. CMN,Communications,14859,0.08,2022-06-30,2025-01-22,Reduce,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,AVB,AVALONBAY COMMUNITIES INC CMN,,14815,0.08,2022-12-06,2025-05-19,Add,Dependent=100,False,,2026-08-14
-K000389,K000389,Rohit Khanna,DOW,DOW INC CMN,Materials,13888,0.08,2022-12-06,2025-05-19,Add,Dependent=62;Spouse=38,False,,2026-12-04
+K000389,K000389,Rohit Khanna,STLD,STEEL DYNAMICS INC CMN,Materials,15210,0.08,2022-11-03,2026-10-01,Reduce,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ZS,"ZSCALER, INC. CMN",Technology,14751,0.08,2022-11-03,2026-05-15,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,CI,CIGNA GROUP/THE CMN,Health Care,15164,0.08,2023-03-24,2026-09-25,Reduce,Dependent=52;Self=48,False,,2026-12-04
 K000389,K000389,Rohit Khanna,RF,REGIONS FINANCIAL CORPORATION CMN,Financials,14258,0.08,2023-06-26,2023-12-11,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,WRK,WESTROCK COMPANY CMN,,14937,0.08,2023-06-26,2023-06-26,Buy,Dependent=100,False,,2024-07-05
 K000389,K000389,Rohit Khanna,FSLR,FIRST SOLAR INC CMN,Technology,15218,0.08,2023-06-26,2026-10-13,Add,Self=58;Dependent=42,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,BR,BROADRIDGE FINANCIAL SOLUTIONS INC CMN,Industrials,14478,0.08,2023-10-31,2026-05-15,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,DOW,DOW INC CMN,Materials,13888,0.08,2024-02-13,2025-05-19,Add,Dependent=62;Spouse=38,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TFX,TELEFLEX INC. CMN,Health Care,13897,0.08,2024-04-26,2025-02-19,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CMN,Industrials,14729,0.08,2024-04-26,2025-02-19,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LEN,LENNAR CORPORATION CMN CLASS A,Industrials,14895,0.08,2024-04-26,2025-05-19,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,STLD,STEEL DYNAMICS INC CMN,Materials,15210,0.08,2024-06-20,2026-10-01,Reduce,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CDW,CDW CORPORATION CMN,Consumer Discretionary,15559,0.08,2024-05-29,2025-04-09,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,GTLS,"CHART INDUSTRIES, INC. CMN",,14417,0.08,2024-06-24,2024-08-20,Buy,Dependent=100,False,,2026-07-15
-K000389,K000389,Rohit Khanna,ZS,"ZSCALER, INC. CMN",Technology,14751,0.08,2024-09-17,2026-05-15,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,HBAN,HUNTINGTON BANCSHARES INCORPORATED CMN,Financials,15386,0.08,2024-11-15,2025-03-12,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,AVB,AVALONBAY COMMUNITIES INC CMN,,14815,0.08,2025-03-12,2025-05-19,Add,Dependent=100,False,,2026-08-14
 K000389,K000389,Rohit Khanna,NTRS,NORTHERN TRUST CORP CMN,Financials,14379,0.08,2025-03-12,2025-03-12,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ENTG,"ENTEGRIS, INC. CMN",Materials,12244,0.07,2022-05-10,2022-06-27,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,W,WAYFAIR INC. CMN,Consumer Discretionary,13462,0.07,2022-05-10,2022-05-10,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ENTG,"ENTEGRIS, INC. CMN",Materials,12244,0.07,2022-05-10,2022-11-03,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,W,Wayfair Inc. CMN,Consumer Discretionary,13462,0.07,2022-05-10,2022-11-03,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,VFC,VF Corp CMN,Consumer Discretionary,12500,0.07,2022-06-07,2023-08-03,Add,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ENPH,"ENPHASE ENERGY, INC. CMN",Technology,13468,0.07,2022-11-02,2025-05-19,Add,Dependent=39;Spouse=39;Self=22,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,MNST,MONSTER BEVERAGE CORPORATION CMN,Consumer Staples,13443,0.07,2022-11-02,2026-09-11,Reduce,Self=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,BAX,BAXTER INTERNATIONAL INC. CMN,Health Care,12366,0.07,2022-11-02,2026-05-01,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,BDX,"BECTON, DICKINSON AND COMPANY CMN",Health Care,12971,0.07,2022-12-06,2025-05-19,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CHTR,"CHARTER COMMUNICATIONS, INC. CMN",Communications,12026,0.07,2022-12-06,2025-05-19,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,BF.B,BROWN FORMAN CORP CL B CMN,Consumer Staples,12264,0.07,2022-12-06,2024-11-15,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ARE,ALEXANDRIA REAL ESTATE EQUITIES INC,Real Estate,12736,0.07,2023-03-24,2026-09-25,Add,Spouse=51;Dependent=49,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ENPH,"ENPHASE ENERGY, INC. CMN",Technology,13468,0.07,2023-06-26,2025-05-19,Add,Dependent=39;Spouse=39;Self=22,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,ARE,ALEXANDRIA REAL ESTATE EQUITIES INC,Real Estate,12736,0.07,2022-11-03,2026-09-25,Add,Spouse=51;Dependent=49,False,,2026-12-04
+K000389,K000389,Rohit Khanna,COHR,COHERENT CORP CMN,Technology,13347,0.07,2022-11-03,2026-10-13,Add,Dependent=50;Spouse=50,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,ALL,ALLSTATE CORPORATION COMMON STOCK,Financials,13140,0.07,2023-07-13,2025-01-06,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WTW,WILLIS TOWERS WATSON PLC CMN,Financials,11890,0.07,2023-08-03,2026-01-29,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ALB,ALBEMARLE CORP CMN,Materials,13161,0.07,2023-08-03,2025-03-12,Add,Dependent=73;Spouse=27,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LULU,LULULEMON ATHLETICA INC CMN,Consumer Discretionary,13016,0.07,2023-10-31,2026-10-13,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,BF.B,BROWN FORMAN CORP CL B CMN,Consumer Staples,12264,0.07,2023-12-04,2024-11-15,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CHTR,"CHARTER COMMUNICATIONS, INC. CMN",Communications,12026,0.07,2024-04-26,2025-05-19,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,WRB,W.R. BERKLEY CORPORATION CMN,Financials,12583,0.07,2024-05-29,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ZION,ZIONS BANCORP CMN,Financials,12460,0.07,2024-05-29,2024-05-29,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,VRT,VERTIV HOLDINGS LLC CMN CLASS A,Technology,13133,0.07,2024-06-20,2026-10-07,Add,Spouse=50;Dependent=50,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,CVX,CHEVRON CORP NEW COM,Energy,13295,0.07,2024-06-20,2025-05-08,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CNP,"CENTERPOINT ENERGY, INC CMN",Utilities,13160,0.07,2024-08-02,2024-08-02,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,IDXX,IDEXX LABORATORIES CMN,Health Care,12676,0.07,2024-08-05,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,BDX,"BECTON, DICKINSON AND COMPANY CMN",Health Care,12971,0.07,2024-09-09,2025-05-19,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,APO,APOLLO GLOBAL MANAGEMENT INC CMN CLASS A,Financials,12068,0.07,2025-01-15,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CFG,"CITIZENS FINANCIAL GROUP, INC. CMN",Financials,12406,0.07,2025-03-12,2025-03-12,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,MAA,MID-AMERICA APT CMNTYS INC CMN,Real Estate,13060,0.07,2025-05-19,2025-06-23,Add,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,COHR,COHERENT CORP CMN,Technology,13347,0.07,2025-10-17,2026-10-13,Add,Dependent=50;Spouse=50,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,VEEV,VEEVA SYSTEMS INC CMN CLASS A,Technology,12015,0.07,2026-06-02,2026-06-16,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,DG,DOLLAR GENERAL CORPORATION CMN,Consumer Discretionary,10507,0.06,2022-05-10,2026-08-24,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,BX,BLACKSTONE GROUP INC/THE CMN,Financials,10560,0.06,2022-06-10,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,WCN,"WASTE CONNECTIONS, INC. CMN",Utilities,10538,0.06,2022-06-17,2023-06-29,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,DOC,"HEALTHPEAK PROPERTIES, INC. CMN",Real Estate,10049,0.06,2022-06-27,2026-05-01,Reduce,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,BIIB,BIOGEN INC CMN,Health Care,10925,0.06,2022-08-23,2026-09-11,Reduce,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,REG,REGENCY CENTERS CORPORATION CMN,Real Estate,11473,0.06,2022-08-23,2024-05-29,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,BLDR,BUILDERS FIRSTSOURCE INC. CMN,Consumer Discretionary,11488,0.06,2022-11-02,2026-09-25,Reduce,Dependent=68;Self=32,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CAH,"CARDINAL HEALTH, INC. CMN",Health Care,10445,0.06,2022-12-06,2026-02-05,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,EQIX,"EQUINIX, INC. REIT",Real Estate,10381,0.06,2022-12-06,2024-02-13,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,IQV,IQVIA HOLDINGS INC CMN,Industrials,11442,0.06,2022-12-06,2026-06-30,Reduce,Self=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,RSG,REPUBLIC SERVICES INC CMN,Utilities,10031,0.06,2023-03-14,2026-06-16,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,DT,DYNATRACE INC,Technology,10394,0.06,2023-01-12,2023-01-27,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,MELI,"MERCADOLIBRE, INC. CMN",Industrials,10244,0.06,2023-06-26,2023-06-26,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,NWSA,NEWS CORPORATION CMN CLASS A,Communications,11367,0.06,2023-06-26,2023-06-26,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CTAS,CINTAS CORPORATION CMN,Consumer Discretionary,10316,0.06,2023-06-26,2026-06-30,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WTW,WILLIS TOWERS WATSON PLC CMN,Financials,11890,0.06,2023-08-03,2026-01-29,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,OMC,OMNICOM GROUP CMN,Industrials,10604,0.06,2023-10-10,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,COR,CENCORA INC CMN,Health Care,10881,0.06,2024-01-10,2026-10-07,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,GWRE,GUIDEWIRE SOFTWARE INC CMN,Technology,10112,0.06,2024-01-10,2024-01-10,Buy,Spouse=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,EQIX,"EQUINIX, INC. REIT",Real Estate,10381,0.06,2024-02-13,2024-02-13,Buy,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,REG,REGENCY CENTERS CORPORATION CMN,Real Estate,11473,0.06,2024-05-29,2024-05-29,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,XEL,XCEL ENERGY INC. CMN,Utilities,11716,0.06,2024-06-20,2024-08-20,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ATO,ATMOS ENERGY CORPORATION CMN,Utilities,11260,0.06,2024-08-02,2024-08-02,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,WEC,"WEC ENERGY GROUP, INC. CMN",Utilities,11529,0.06,2024-08-02,2024-08-02,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,NVR,N V R INC CMN,Industrials,10131,0.06,2024-08-21,2024-08-22,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,SMCI,"SUPER MICRO COMPUTER, INC. CMN CLASS A",Technology,10563,0.06,2024-11-15,2024-11-15,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,MMM,3M COMPANY CMN,Health Care,10291,0.06,2025-05-19,2025-05-19,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,VEEV,VEEVA SYSTEMS INC CMN CLASS A,Technology,12015,0.06,2026-06-02,2026-06-16,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,YUM,YUM BRANDS INC CMN,Consumer Discretionary,9034,0.05,2022-05-10,2026-10-07,Reduce,Self=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ALLY,ALLY FINANCIAL INC. CMN,Financials,8590,0.05,2022-05-10,2022-06-27,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,SYY,SYSCO CORPORATION CMN,Consumer Staples,9127,0.05,2022-05-10,2026-09-25,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,STZ,CONSTELLATION BRANDS INC CMN CLASS A,Consumer Staples,9349,0.05,2022-05-10,2026-10-13,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,U,UNITY SOFTWARE INC. CMN,Technology,8315,0.05,2022-05-10,2022-05-10,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,SBUX,STARBUCKS CORP CMN,Consumer Discretionary,9290,0.05,2022-05-23,2026-09-25,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,VFC,VF Corp CMN,Consumer Discretionary,8881,0.05,2022-06-07,2023-08-03,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,PYPL,PAYPAL HOLDINGS INC. CMN,Industrials,9895,0.05,2022-06-16,2026-09-25,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,DAL,DELTA AIR LINES INC. CMN,Transportation,8371,0.05,2022-06-17,2026-09-11,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,DOC,"HEALTHPEAK PROPERTIES, INC. CMN",Real Estate,10049,0.05,2022-06-27,2026-05-01,Reduce,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,OTIS,OTIS WORLDWIDE CORPORATION CMN,Industrials,9421,0.05,2022-08-23,2026-10-13,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,DXCM,"DEXCOM, INC. CMN",Health Care,9457,0.05,2022-08-23,2026-06-30,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CBRE,CBRE GROUP INC CMN CLASS A,Real Estate,8396,0.05,2022-08-23,2026-10-13,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,GIS,GENERAL MILLS INC CMN,Consumer Staples,8404,0.05,2022-08-23,2026-06-16,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CE,CELANESE CORPORATION COMMON STOCK,Materials,8520,0.05,2022-08-23,2025-02-25,Reduce,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CMG,CHIPOTLE MEXICAN GRILL INC. CMN,Consumer Discretionary,8542,0.05,2022-11-02,2026-10-07,Reduce,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,HSY,THE HERSHEY COMPANY CMN,Consumer Staples,8309,0.05,2022-11-02,2026-10-07,Reduce,Self=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,META,META PLATFORMS INC CLASS A COMMON STOCK,Technology,9966,0.05,2022-12-06,2025-04-04,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,NVR,N V R INC CMN,Industrials,10131,0.05,2023-01-03,2024-08-22,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,UHS,UNIVERSAL HEALTH SVC CL B CMN CLASS B,Health Care,10032,0.05,2023-01-11,2023-01-11,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,AMED,"AMEDISYS, INC. CMN",,9915,0.05,2023-01-11,2023-01-11,Buy,Dependent=100,False,,2025-08-14
+K000389,K000389,Rohit Khanna,META,META PLATFORMS INC CLASS A COMMON STOCK,Technology,9966,0.05,2023-02-14,2025-04-04,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,GPN,GLOBAL PAYMENTS INC. CMN,Industrials,8324,0.05,2023-03-14,2026-04-24,Reduce,Self=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,L,LOEWS CORPORATION CMN,Financials,8333,0.05,2023-03-14,2026-10-07,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,EXR,EXTRA SPACE STORAGE INC. CMN,Real Estate,9382,0.05,2023-03-14,2026-09-25,Reduce,Self=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,RSG,REPUBLIC SERVICES INC CMN,Utilities,10031,0.05,2023-03-14,2026-06-16,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CE,CELANESE CORPORATION COMMON STOCK,Materials,8520,0.05,2023-03-24,2025-02-25,Reduce,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,AVY,AVERY DENNISON CORPORATION CMN,Materials,9291,0.05,2023-03-24,2026-06-30,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,DKS,DICK'S SPORTING GOODS INC CMN,Consumer Discretionary,9290,0.05,2023-06-29,2023-06-29,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,SNY,Sanofi Sponsored ADR CMN,Health Care,8883,0.05,2023-08-11,2023-08-11,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,AON,AON PUBLIC LIMITED COMPANY CMN,Financials,8214,0.05,2023-09-06,2023-09-06,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,NWL,NEWELL BRANDS INC CMN,Materials,8440,0.05,2023-09-06,2023-10-10,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,RHI,ROBERT HALF INC CMN,Industrials,9525,0.05,2023-11-03,2024-04-23,Add,Self=51;Dependent=49,False,,2026-12-04
+K000389,K000389,Rohit Khanna,GWRE,GUIDEWIRE SOFTWARE INC CMN,Technology,10112,0.05,2024-01-10,2024-01-10,Buy,Spouse=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,BERY,BERRY GLOBAL GROUP INC CMN,,9072,0.05,2024-01-10,2024-01-10,Buy,Spouse=100,False,,2025-04-29
 K000389,K000389,Rohit Khanna,PSA,PUBLIC STORAGE CMN,Real Estate,9293,0.05,2024-04-26,2025-05-19,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,INFN,INFINERA CORPORATION CMN,,9930,0.05,2024-05-15,2024-05-15,Buy,Spouse=100,False,,2025-02-28
-K000389,K000389,Rohit Khanna,F,FORD MOTOR COMPANY CMN,Consumer Discretionary,9597,0.05,2024-05-29,2024-05-29,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CTLT,"CATALENT, INC. CMN",,9479,0.05,2024-05-29,2024-05-29,Buy,Dependent=100,False,,2024-12-17
 K000389,K000389,Rohit Khanna,NCLH,NORWEGIAN CRUISE LINE HLDG LTD CMN,Transportation,9044,0.05,2024-05-29,2024-05-29,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,AEE,AMEREN CORPORATION CMN,Utilities,9431,0.05,2024-06-20,2026-09-25,Reduce,Dependent=100,False,,2026-12-04
@@ -2066,20 +2085,22 @@ K000389,K000389,Rohit Khanna,EMN,EASTMAN CHEMICAL COMPANY CMN,Materials,6669,0.0
 K000389,K000389,Rohit Khanna,PLD,PROLOGIS INC CMN,Real Estate,7690,0.04,2022-05-10,2026-10-13,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,SBAC,SBA COMMUNICATIONS CORPORATION CMN,Real Estate,7974,0.04,2022-05-10,2026-09-25,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,BMRN,BIOMARIN PHARMACEUTICAL INC. CMN,Health Care,6701,0.04,2022-05-10,2023-03-14,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,U,Unity Software Inc. CMN,Technology,8315,0.04,2022-05-10,2022-11-03,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,UPS,UNITED PARCEL SERVICE INC CLASS B COMMON STOCK,Transportation,7538,0.04,2022-05-23,2026-10-13,Reduce,Self=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CPT,CAMDEN PROPERTY TRUST CMN,Real Estate,7097,0.04,2022-12-06,2025-05-19,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ESS,ESSEX PROPERTY TRUST INC CMN,Real Estate,8178,0.04,2022-12-06,2025-05-19,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MKC,MCCORMICK & CO NON VTG SHRS,Consumer Staples,6398,0.04,2023-02-14,2023-12-04,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,WST,WEST PHARMACEUTICAL SERVICES INC,Health Care,7578,0.04,2023-03-14,2026-06-02,Reduce,Self=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,HSY,THE HERSHEY COMPANY CMN,Consumer Staples,8309,0.04,2022-11-02,2026-10-07,Reduce,Self=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,WST,WEST PHARMACEUTICAL SERVICES INC,Health Care,7578,0.04,2022-11-03,2026-06-02,Reduce,Self=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,LVS,LAS VEGAS SANDS CORP CMN,Consumer Discretionary,7523,0.04,2022-11-03,2026-09-25,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,YNDX,YANDEX N.V. CMN,,8001,0.04,2023-06-15,2023-06-15,Buy,Dependent=100,False,,2024-08-19
 K000389,K000389,Rohit Khanna,VRSK,VERISK ANALYTICS INC CMN,Technology,7397,0.04,2023-06-29,2026-10-07,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,AME,AMETEK INC (NEW) CMN,Technology,8152,0.04,2023-08-03,2026-09-04,Buy,Spouse=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,ORLY,O REILLY AUTOMOTIVE INC. CMN,Consumer Discretionary,7914,0.04,2023-08-03,2026-09-25,Reduce,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,LVS,LAS VEGAS SANDS CORP CMN,Consumer Discretionary,7523,0.04,2024-01-10,2026-09-25,Buy,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,AON,AON PUBLIC LIMITED COMPANY CMN,Financials,8214,0.04,2023-09-06,2023-09-06,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,BG,BUNGE GLOBAL SA CMN,Consumer Staples,7968,0.04,2024-02-13,2025-02-25,Reduce,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,FI,"FISERV, INC. CMN",,8000,0.04,2024-05-29,2024-05-29,Buy,Dependent=100,False,,cost
 K000389,K000389,Rohit Khanna,EIX,EDISON INTERNATIONAL CMN,Utilities,7064,0.04,2024-08-02,2024-08-02,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,IP,INTERNATIONAL PAPER CO. CMN,Materials,6586,0.04,2024-08-07,2024-08-07,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ESS,ESSEX PROPERTY TRUST INC CMN,Real Estate,8178,0.04,2025-05-19,2025-05-19,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CPT,CAMDEN PROPERTY TRUST CMN,Real Estate,7097,0.04,2025-05-19,2025-05-19,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,COIN,COINBASE GLOBAL INC. CMN CLASS A,Financials,8126,0.04,2025-12-05,2026-09-11,Add,Dependent=51;Spouse=49,False,,2026-12-04
 K000389,K000389,Rohit Khanna,EXE,EXPAND ENERGY CORP CMN,Energy,7889,0.04,2025-12-17,2026-06-18,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CVNA,CARVANA CO CMN CLASS A,Consumer Discretionary,6901,0.04,2026-01-06,2026-10-13,Reduce,Spouse=100,False,,2026-12-04
@@ -2088,31 +2109,32 @@ K000389,K000389,Rohit Khanna,AZN,ASTRAZENECA PLC CMN,Health Care,8021,0.04,2026-
 K000389,K000389,Rohit Khanna,NRG,NRG ENERGY INC. CMN,Utilities,7962,0.04,2026-06-16,2026-09-25,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,P,EVERPURE INC CMN CLASS A,Technology,7138,0.04,2026-09-25,2026-09-25,Buy,Spouse=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,VYLR,VYLOR INC CMN,Consumer Staples,7509,0.04,2026-10-12,2026-10-12,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,MAT,"Mattel, Inc. CMN",Consumer Discretionary,6096,0.03,2022-11-02,2022-11-02,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CMCSA,COMCAST CORPORATION CMN CLASS A VOTING,Communications,6330,0.03,2022-12-06,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MAT,"Mattel, Inc. CMN",Consumer Discretionary,6096,0.03,2022-09-08,2022-11-03,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,MKC,MCCORMICK & CO NON VTG SHRS,Consumer Staples,6398,0.03,2023-02-14,2023-12-04,Buy,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CMCSA,COMCAST CORPORATION CMN CLASS A VOTING,Communications,6330,0.03,2023-06-26,2026-02-17,Reduce,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,DXC,DXC TECHNOLOGY COMPANY CMN,Technology,4807,0.03,2023-06-29,2023-06-29,Buy,Spouse=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,FICO,FAIR ISAAC CORPORATION CMN,Industrials,4706,0.03,2024-04-26,2026-10-07,Reduce,Self=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,DECK,DECKERS OUTDOOR CORP CMN,Materials,5942,0.03,2024-09-09,2026-04-13,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,ALK,ALASKA AIR GROUP INC (DEL HLDG) CMN,Transportation,5461,0.03,2024-11-15,2024-11-15,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,CLX,CLOROX CO (THE) (DELAWARE) CMN,Consumer Staples,5865,0.03,2024-11-15,2024-11-15,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,NKE,NIKE CLASS B CMN CLASS B,Materials,3184,0.02,2022-05-23,2026-10-13,Reduce,Self=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,LUMN,Lumen Technologies Inc CMN,Communications,4386,0.02,2022-11-02,2022-11-02,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,XRAY,DENTSPLY SIRONA INC CMN,Health Care,4470,0.02,2022-11-03,2023-11-03,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,LUMN,LUMEN TECHNOLOGIES INC CMN,Communications,4386,0.02,2022-11-02,2022-11-03,Add,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CC,CHEMOURS COMPANY (THE) CMN,Materials,3556,0.02,2022-11-03,2024-01-10,Buy,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,COTY,"COTY, INC. CMN CLASS A",Consumer Staples,2917,0.02,2023-06-29,2023-06-29,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,FDS,FACTSET RESEARCH SYSTEMS INC CMN,Technology,2745,0.02,2024-01-10,2026-10-22,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,CC,CHEMOURS COMPANY (THE) CMN,Materials,3556,0.02,2024-01-10,2024-01-10,Buy,Spouse=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,XRAY,DENTSPLY SIRONA INC CMN,Health Care,4470,0.02,2023-10-02,2023-11-03,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,LKQ,LKQ CORPORATION CMN,Industrials,4413,0.02,2025-06-23,2025-06-23,Buy,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,GPK,GRAPHIC PACKAGING HLDG CO CMN,Materials,4395,0.02,2025-06-23,2025-06-23,Buy,Spouse=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,SNAP,SNAP INC. CMN CLASS A,Technology,1877,0.01,2022-05-10,2022-08-23,Add,Dependent=100,True,House Select Committee on China,2026-12-04
+K000389,K000389,Rohit Khanna,SNAP,SNAP INC. CMN CLASS A,Technology,1877,0.01,2022-05-10,2022-11-03,Add,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,PLUG,PLUG POWER INC. CMN,Industrials,1279,0.01,2022-05-10,2023-03-24,Add,Dependent=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,SEDG,"SOLAREDGE TECHNOLOGIES, INC. CMN",Technology,1408,0.01,2022-05-10,2023-06-26,Add,Dependent=100,True,House Select Committee on China,2026-12-04
-K000389,K000389,Rohit Khanna,FMC,FMC CORPORATION CMN,Materials,1655,0.01,2022-08-23,2024-11-15,Add,Dependent=75;Spouse=25,False,,2026-12-04
 K000389,K000389,Rohit Khanna,TDOC,TELADOC HEALTH INC CMN,Health Care,2631,0.01,2023-06-26,2023-06-26,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,FMC,FMC CORPORATION CMN,Materials,1655,0.01,2023-08-03,2024-11-15,Add,Dependent=75;Spouse=25,False,,2026-12-04
+K000389,K000389,Rohit Khanna,FDS,FACTSET RESEARCH SYSTEMS INC CMN,Technology,2745,0.01,2024-01-10,2026-10-22,Reduce,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,TAK,TAKEDA PHARMACEUTICAL CO LTD SPONSORED ADR CMN,Health Care,2437,0.01,2025-06-13,2026-02-13,Reduce,Spouse=100,False,,2026-12-04
 K000389,K000389,Rohit Khanna,GTM,ZoomInfo Technologies Inc CMN,Technology,841,0.0,2022-06-27,2022-11-02,Buy,Dependent=100,True,House Select Committee on China,2026-12-04
 K000389,K000389,Rohit Khanna,LCID,Lucid Group Inc CMN,Consumer Discretionary,165,0.0,2022-11-02,2022-11-02,Buy,Dependent=100,False,,2026-12-04
-K000389,K000389,Rohit Khanna,ANSS,"ANSYS, INC. CMN",,523,0.0,2022-11-02,2025-02-25,Reduce,Spouse=51;Dependent=49,False,,2026-12-04
-K000389,K000389,Rohit Khanna,CHPT,ChargePoint Holdings Inc CMN,Industrials,335,0.0,2022-11-09,2022-11-09,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,CHPT,Chargepoint Holdings Inc CMN,Industrials,335,0.0,2022-11-03,2022-11-09,Buy,Dependent=100,False,,2026-12-04
+K000389,K000389,Rohit Khanna,ANSS,"ANSYS, INC. CMN",,523,0.0,2023-06-26,2025-02-25,Reduce,Spouse=51;Dependent=49,False,,2026-12-04
 K000389,K000389,Rohit Khanna,PARA,PARAMOUNT GLOBAL CMN CLASS B,Technology,0,0.0,2024-09-09,2024-09-09,Buy,Spouse=100,True,House Select Committee on China,2026-12-04
 K000398,K000398,Thomas H. Kean Jr,ILMN,"Illumina, Inc. - Common Stock",Technology,57793,10.47,2024-04-19,2025-04-01,Add,Self=100,True,House Energy and Commerce,2026-12-04
 K000398,K000398,Thomas H. Kean Jr,AMZN,"Amazon.com, Inc. - Common Stock",Consumer Discretionary,48604,8.8,2025-01-16,2026-07-08,Add,Self=100,False,,2026-12-04
@@ -2365,7 +2387,7 @@ M001157,M001157,Michael T. McCaul,PAYX,PAYCHEX INC,Industrials,687574,17.43,2026
 M001157,M001157,Michael T. McCaul,BAX,BAXTER INTERNATIONAL INC,Health Care,378246,9.59,2026-01-13,2026-03-23,Add,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,GPC,GENUINE PARTS CO,Industrials,336303,8.53,2024-12-13,2026-06-18,Add,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,IFF,INTERNATIONAL FLAVORS & FRAGRANCES,Materials,218961,5.55,2026-01-13,2026-01-13,Buy,Spouse=100,False,,2026-12-04
-M001157,M001157,Michael T. McCaul,ACN,ACCENTURE PLC,Industrials,205705,5.22,2022-12-15,2026-08-28,Add,Spouse=100,False,,2026-12-04
+M001157,M001157,Michael T. McCaul,ACN,ACCENTURE PLC,Industrials,205705,5.22,2022-11-15,2026-08-28,Add,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,HAYW,"Hayward Holdings, Inc.",Industrials,158694,4.02,2024-12-19,2025-03-04,Add,Dependent=53;Spouse=47,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,ARE,ALEXANDRIA REAL ESTATE EQUITIES,Real Estate,150434,3.81,2026-02-06,2026-03-23,Buy,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,TSN,TYSON FOODS INC,Consumer Staples,125476,3.18,2023-08-18,2026-06-18,Add,Spouse=100,False,,2026-12-04
@@ -2376,7 +2398,7 @@ M001157,M001157,Michael T. McCaul,VVV,VALVOLINE INC,Energy,85976,2.18,2024-01-17
 M001157,M001157,Michael T. McCaul,APH,AMPHENOL CORP CLASS A,Technology,76226,1.93,2026-05-22,2026-05-26,Add,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,NFG,NATIONAL FUEL GAS CO,Utilities,71403,1.81,2021-12-22,2026-06-26,Buy,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,HWM,HOWMET AEROSPACE INC,Materials,63113,1.6,2024-11-19,2026-06-18,Reduce,Dependent=100,False,,2026-12-04
-M001157,M001157,Michael T. McCaul,GE,General Electric Co,Industrials,55220,1.4,2022-05-04,2022-12-14,Add,Dependent=100,False,,2026-12-04
+M001157,M001157,Michael T. McCaul,GE,General Electric Co,Industrials,55220,1.4,2022-05-04,2022-05-04,Buy,Dependent=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,P,"EVERPURE, INC. CLASS A",Technology,53988,1.37,2026-04-27,2026-05-11,Add,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,SWK,STANLEY BLACK & DECKER INC,Industrials,52159,1.32,2025-07-24,2026-03-13,Buy,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,COP,CONOCOPHILLIPS,Energy,48918,1.24,2024-08-26,2026-08-26,Reduce,Dependent=100,False,,2026-12-04
@@ -2387,7 +2409,7 @@ M001157,M001157,Michael T. McCaul,GPN,GLOBAL PAYMENTS INC,Industrials,43541,1.1,
 M001157,M001157,Michael T. McCaul,DHR,DANAHER CORPORATION,Technology,43386,1.1,2025-07-25,2026-05-22,Add,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,SPOT,SPOTIFY TECHNOLOGY S.A.,Communications,41548,1.05,2026-02-04,2026-05-22,Add,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,DELL,DELL TECHNOLOGIES INC CL C,Technology,41016,1.04,2026-05-29,2026-06-18,Add,Spouse=100,False,,2026-12-04
-M001157,M001157,Michael T. McCaul,ENTG,ENTEGRIS INC,Materials,39363,1.0,2022-12-15,2026-05-26,Add,Spouse=100,False,,2026-12-04
+M001157,M001157,Michael T. McCaul,ENTG,ENTEGRIS INC,Materials,39363,1.0,2022-11-17,2026-05-26,Add,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,UNH,UNITEDHEALTH GROUP INC,Health Care,36526,0.93,2022-05-04,2025-11-04,Buy,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,ISRG,INTUITIVE SURGICAL INC,Health Care,36174,0.92,2026-08-07,2026-08-07,Buy,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,LPX,LOUISIANA PACIFIC CORP,Materials,35695,0.91,2026-02-27,2026-08-20,Buy,Spouse=100,False,,2026-12-04
@@ -2414,7 +2436,7 @@ M001157,M001157,Michael T. McCaul,UBER,UBER TECHNOLOGIES INC,Industrials,7051,0.
 M001157,M001157,Michael T. McCaul,BSX,BOSTON SCIENTIFIC CORP,Health Care,5201,0.13,2022-02-07,2026-03-27,Buy,Spouse=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,LYB,Lyondell Basell Industries NV,Materials,5320,0.13,2022-05-04,2022-05-04,Buy,Dependent=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,PRGO,PERRIGO CO,Health Care,4233,0.11,2022-02-01,2022-02-01,Buy,Dependent=100,False,,2026-12-04
-M001157,M001157,Michael T. McCaul,MAN,ManpowerGroup Inc,Industrials,3919,0.1,2022-02-15,2022-12-14,Add,Dependent=100,False,,2026-12-04
+M001157,M001157,Michael T. McCaul,MAN,ManpowerGroup Inc.,Industrials,3919,0.1,2022-02-15,2022-02-15,Buy,Dependent=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,CNXC,Concentrix Corporation,Industrials,1427,0.04,2022-02-15,2022-02-15,Buy,Dependent=100,False,,2026-12-04
 M001157,M001157,Michael T. McCaul,XRAY,DENTSPLY SIRONA Inc,Health Care,1271,0.03,2022-02-15,2022-02-15,Buy,Dependent=100,False,,2026-12-04
 M001180,M001180,David B. McKinley,LIN,Linde plc Ordinary Share,Materials,70767,53.48,2021-12-06,2021-12-06,Add,Joint=80;Self=20,False,,2026-12-04
@@ -2779,25 +2801,24 @@ S000929,S000929,Victoria Spartz,SPG,"Simon Property Group, Inc. Common Stock",Re
 S001148,S001148,Michael K. Simpson,USB,U.S. Bancorp,Financials,58299,61.38,2023-03-14,2023-03-14,Buy,Self=100,False,,2026-12-04
 S001148,S001148,Michael K. Simpson,TROW,"T. Rowe Price Group, Inc.",Financials,32714,34.44,2022-08-03,2022-08-03,Buy,Self=100,False,,2026-12-04
 S001148,S001148,Michael K. Simpson,AAL,"American Airlines Group, Inc.",Transportation,3971,4.18,2021-03-18,2021-03-18,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,AVGO,Broadcom Inc,Technology,55820,14.1,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,HWM,HOWMET AEROSPACE INC,Materials,51441,12.99,2022-07-28,2022-07-28,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,NVDA,NVIDIA CORP,Technology,47766,12.06,2022-02-22,2022-02-22,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,MSI,MOTOROLA SOLUTIONS INC,Technology,39216,9.91,2022-08-01,2022-08-09,Add,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,PLD,PROLOGIS INC,Real Estate,19532,4.93,2022-02-28,2022-10-19,Add,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,ETR,Entergy Corp,Utilities,18824,4.75,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,ROST,ROSS STORES INC,Consumer Discretionary,15757,3.98,2022-01-05,2022-01-05,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,CPRT,COPART INC,Consumer Discretionary,15666,3.96,2022-07-19,2022-10-19,Add,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,TXN,Texas Instruments,Technology,15029,3.8,2022-02-22,2022-11-08,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,PEP,PEPSICO INC,Consumer Staples,14156,3.58,2022-11-08,2022-11-08,Add,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,JNJ,Johnson & Johnson,Health Care,13902,3.51,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,AEE,AMEREN CORP,Utilities,13316,3.36,2022-10-13,2022-10-13,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,CCI,CROWN CASTLE INC,Real Estate,13117,3.31,2022-11-08,2022-11-08,Add,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,SPGI,S&P GLOBAL,Industrials,11003,2.78,2022-02-28,2022-02-28,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,TRU,TRANSUNION,Industrials,10742,2.71,2022-12-09,2022-12-09,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,MELI,MERCADOLIBRE INC,Industrials,10543,2.66,2022-01-14,2022-01-14,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,MDT,Medtronic,Health Care,10426,2.63,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,DG,Dollar General,Consumer Discretionary,9892,2.5,2022-04-21,2022-06-13,Add,Self=100,False,,2026-12-04
-S001180,S001180,Kurt Schrader,HD,Home Depot,Consumer Discretionary,9766,2.47,2022-01-20,2022-11-25,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,AVGO,BROADCOM INC,Technology,55820,14.29,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,HWM,HOWMET AEROSPACE INC,Materials,51441,13.17,2022-07-28,2022-07-28,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,NVDA,NVIDIA CORP,Technology,47766,12.23,2022-02-22,2022-02-22,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,MSI,MOTOROLA SOLUTIONS INC,Technology,39216,10.04,2022-08-01,2022-08-09,Add,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,CPRT,COPART INC,Consumer Discretionary,22951,5.88,2022-02-25,2022-10-19,Add,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,PLD,PROLOGIS INC,Real Estate,19532,5.0,2022-02-28,2022-10-19,Add,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,ETR,ENTERGY CORP,Utilities,18824,4.82,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,ROST,ROSS STORES INC,Consumer Discretionary,15757,4.03,2022-01-05,2022-01-05,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,TXN,TEXAS INSTRUMENTS,Technology,15029,3.85,2022-02-22,2022-11-08,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,BLK,BLACKROCK,Financials,14681,3.76,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,JNJ,JOHNSON & JOHNSON,Health Care,13902,3.56,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,AEE,AMEREN CORP,Utilities,13316,3.41,2022-10-13,2022-10-13,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,SPGI,S&P GLOBAL,Industrials,11003,2.82,2022-02-28,2022-02-28,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,TRU,TRANSUNION,Industrials,10742,2.75,2022-12-09,2022-12-09,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,MELI,MERCADOLIBRE INC,Industrials,10543,2.7,2022-01-14,2022-01-14,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,MDT,MEDTRONIC,Health Care,10426,2.67,2022-11-08,2022-11-08,Buy,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,DG,Dollar General,Consumer Discretionary,9892,2.53,2022-04-21,2022-06-13,Add,Self=100,False,,2026-12-04
+S001180,S001180,Kurt Schrader,HD,HOME DEPOT,Consumer Discretionary,9766,2.5,2022-01-20,2022-11-25,Buy,Self=100,False,,2026-12-04
 S001185,S001185,Terri A. Sewell,AAPL,Apple Inc. - Common Stock,Technology,14632,58.53,2025-04-10,2025-04-10,Buy,Self=100,False,,2026-12-04
 S001185,S001185,Terri A. Sewell,NVDA,NVIDIA Corporation - Common Stock,Technology,10366,41.47,2025-04-10,2025-04-10,Buy,Self=100,False,,2026-12-04
 S001198,S001198,Daniel S Sullivan,NVDA,NVIDIA Corporation - Common Stock,Technology,208881,33.06,2022-11-22,2022-11-22,Add,Dependent=100,True,"Senate Commerce, Science, and Transportation",2026-12-04
@@ -2808,22 +2829,23 @@ S001198,S001198,Daniel S Sullivan,AAPL,Apple Inc,Technology,56307,8.91,2022-11-2
 S001198,S001198,Daniel S Sullivan,MSFT,Microsoft Corp,Technology,45507,7.2,2022-11-22,2023-08-22,Reduce,Dependent=100,True,"Senate Commerce, Science, and Transportation",2026-12-04
 S001198,S001198,Daniel S Sullivan,DIS,Walt Disney Company (The) Common Stock,Communications,33457,5.3,2022-11-22,2022-11-22,Add,Dependent=100,True,"Senate Commerce, Science, and Transportation",2026-12-04
 S001198,S001198,Daniel S Sullivan,ADBE,Adobe Inc. - Common Stock,Technology,15857,2.51,2022-11-22,2022-11-30,Reduce,Dependent=100,True,"Senate Commerce, Science, and Transportation",2026-12-04
-S001201,S001201,Thomas Suozzi,ETN,Eaton Corp. PLC common stock,Industrials,164885,29.57,2021-06-04,2022-10-11,Add,Self=100,False,,2026-12-04
-S001201,S001201,Thomas Suozzi,MLM,"Martin Marietta Materials, Inc.",Materials,65001,11.66,2018-10-01,2018-10-02,Add,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,GS,"Goldman Sachs Group, Inc.",Financials,48526,8.7,2022-05-16,2022-05-16,Add,Self=100,False,,2026-12-04
-S001201,S001201,Thomas Suozzi,IP,International Paper Company,Materials,34500,6.19,2018-10-01,2021-06-04,Reduce,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,GE,General Electric Company (GE) [ST],Industrials,32500,5.83,2018-05-08,2021-06-01,Buy,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,GM,General Motors Company,Consumer Discretionary,32500,5.83,2018-06-27,2022-03-04,Buy,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,MP,MP Materials Corp.,Materials,32427,5.82,2022-05-05,2022-05-05,Buy,Self=100,False,,2026-12-04
-S001201,S001201,Thomas Suozzi,CCK,"Crown Holdings, Inc.",Industrials,26499,4.75,2018-10-02,2019-09-24,Reduce,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,WM,"Waste Management, Inc.",Utilities,24500,4.39,2018-10-01,2020-03-20,Reduce,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,GFS,GlobalFoundries Inc. - Ordinary Share,Technology,20748,3.72,2022-03-04,2022-03-04,Buy,Self=100,True,House Select Committee on China,2026-12-04
-S001201,S001201,Thomas Suozzi,RH,RH,Consumer Discretionary,18964,3.4,2022-03-04,2022-05-05,Add,Self=100,False,,2026-12-04
-S001201,S001201,Thomas Suozzi,JPM,JP Morgan Chase & Co.,Financials,16500,2.96,2020-01-01,2021-06-04,Reduce,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,DWDP,DowDuPont Inc.,,16001,2.87,2019-03-05,2019-03-05,Add,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,CRWD,"CrowdStrike Holdings, Inc. - Class A",Technology,8000,1.43,2019-07-08,2019-07-08,Buy,Self=100,True,House Select Committee on China,cost
-S001201,S001201,Thomas Suozzi,BYND,"Beyond Meat, Inc. - Common stock",Consumer Staples,8000,1.43,2019-08-01,2019-08-01,Buy,Self=100,False,,cost
-S001201,S001201,Thomas Suozzi,JMP,JMP Group LLC Common Shares,,8000,1.43,2020-03-10,2020-03-10,Buy,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,ETN,Eaton Corp. PLC common stock,Industrials,164885,26.1,2021-06-04,2022-10-11,Add,Self=100,False,,2026-12-04
+S001201,S001201,Thomas Suozzi,DINO,HF Sinclair Corp. common stock,Transportation,74127,11.73,2022-08-03,2022-08-03,Buy,Self=100,False,,2026-12-04
+S001201,S001201,Thomas Suozzi,MLM,"Martin Marietta Materials, Inc.",Materials,65001,10.29,2018-10-01,2018-10-02,Add,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,GS,"Goldman Sachs Group, Inc.",Financials,48526,7.68,2022-05-16,2022-05-16,Add,Self=100,False,,2026-12-04
+S001201,S001201,Thomas Suozzi,IP,International Paper Company,Materials,34500,5.46,2018-10-01,2021-06-04,Reduce,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,GE,General Electric Company (GE) [ST],Industrials,32500,5.15,2018-05-08,2021-06-01,Buy,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,GM,General Motors Company,Consumer Discretionary,32500,5.15,2018-06-27,2022-03-04,Buy,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,MP,MP Materials Corp.,Materials,32427,5.13,2022-05-05,2022-05-05,Buy,Self=100,False,,2026-12-04
+S001201,S001201,Thomas Suozzi,CCK,"Crown Holdings, Inc.",Industrials,26499,4.2,2018-10-02,2019-09-24,Reduce,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,WM,"Waste Management, Inc.",Utilities,24500,3.88,2018-10-01,2020-03-20,Reduce,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,GFS,GlobalFoundries Inc. - Ordinary Share,Technology,20748,3.28,2022-03-04,2022-03-04,Buy,Self=100,True,House Select Committee on China,2026-12-04
+S001201,S001201,Thomas Suozzi,RH,RH,Consumer Discretionary,18964,3.0,2022-03-04,2022-05-05,Add,Self=100,False,,2026-12-04
+S001201,S001201,Thomas Suozzi,JPM,JP Morgan Chase & Co.,Financials,16500,2.61,2020-01-01,2021-06-04,Reduce,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,DWDP,DowDuPont Inc.,,16001,2.53,2019-03-05,2019-03-05,Add,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,CRWD,"CrowdStrike Holdings, Inc. - Class A",Technology,8000,1.27,2019-07-08,2019-07-08,Buy,Self=100,True,House Select Committee on China,cost
+S001201,S001201,Thomas Suozzi,BYND,"Beyond Meat, Inc. - Common stock",Consumer Staples,8000,1.27,2019-08-01,2019-08-01,Buy,Self=100,False,,cost
+S001201,S001201,Thomas Suozzi,JMP,JMP Group LLC Common Shares,,8000,1.27,2020-03-10,2020-03-10,Buy,Self=100,False,,cost
 S001203,S001203,Tina Smith,TCMD,Tactile Systems Technology Inc,Health Care,619996,65.19,2023-11-08,2024-11-12,Add,Spouse=100,True,Senate Finance,2026-12-04
 S001203,S001203,Tina Smith,AORT,"Artivion, Inc. Common Stock",Health Care,331023,34.81,2022-09-23,2023-11-16,Add,Spouse=100,True,Senate Finance,2026-12-04
 S001211,S001211,Greg Stanton,MMM,3M Company,Health Care,22251,100.0,2023-09-26,2023-09-26,Buy,Spouse=100,False,,2026-12-04
